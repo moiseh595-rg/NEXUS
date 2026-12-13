@@ -327,3 +327,81 @@ p {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* ==================================================
+   Geometric icon alignment
+   ================================================== */
+
+:is(
+    .concept-icon,
+    .daily-plus,
+    .scenario-plus,
+    .case-toggle,
+    .tool-plus,
+    .giant-icon,
+    .node-symbol,
+    .history-analysis summary span
+) {
+    display: inline-grid !important;
+    place-items: center !important;
+
+    flex-shrink: 0;
+    font-size: 0 !important;
+    line-height: 0 !important;
+
+    background-image:
+        linear-gradient(currentColor, currentColor),
+        linear-gradient(currentColor, currentColor);
+
+    background-size:
+        12px 2px,
+        2px 12px;
+
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Preserve the open-state background colours. */
+
+.daily-event[open] .daily-plus,
+.future-scenario[open] .scenario-plus,
+.regulation-tool[open] .tool-plus {
+    background-image:
+        linear-gradient(currentColor, currentColor),
+        linear-gradient(currentColor, currentColor);
+
+    background-size:
+        12px 2px,
+        2px 12px;
+
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Historical analysis indicators */
+
+.history-analysis summary span {
+    width: 24px;
+    height: 24px;
+}
+
+/* Debate indicators */
+
+.debate-argument > summary::after {
+    content: "";
+    display: block;
+
+    width: 20px;
+    height: 20px;
+
+    background-image:
+        linear-gradient(currentColor, currentColor),
+        linear-gradient(currentColor, currentColor);
+
+    background-size:
+        12px 2px,
+        2px 12px;
+
+    background-position: center;
+    background-repeat: no-repeat;
+}
