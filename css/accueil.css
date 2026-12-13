@@ -2093,3 +2093,51 @@
     background-size: contain;
     background-color: var(--obsidian);
 }
+
+
+/* ==================================================
+   Homepage — horizontal overflow containment
+   ================================================== */
+
+main#contenu {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+}
+
+main#contenu > section {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+}
+
+main#contenu .container {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.giants-panels,
+.network-map,
+.timeline-track {
+    min-width: 0;
+    max-width: 100%;
+}
+
+.timeline-track {
+    overscroll-behavior-x: contain;
+}
+
+@media screen and (max-width: 600px) {
+
+    .timeline-track {
+        overflow-x: clip;
+        overflow-y: visible;
+    }
+
+    .timeline-event {
+        min-width: 0;
+        max-width: 100%;
+    }
+}
