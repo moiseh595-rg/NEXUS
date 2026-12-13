@@ -1,0 +1,691 @@
+
+/* ========================================
+   CHRONOLOGIE — INTRODUCTION
+   ======================================== */
+
+.history-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: calc(100svh - 85px);
+    background: var(--obsidian);
+}
+
+.history-hero-mosaic {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.history-hero-mosaic div {
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(55%);
+}
+
+.history-hero-mosaic div:nth-child(1) {
+    background-image: url("../images/chronologie/precedents.webp");
+}
+
+.history-hero-mosaic div:nth-child(2) {
+    background-image: url("../images/chronologie/prise-de-conscience.webp");
+}
+
+.history-hero-mosaic div:nth-child(3) {
+    background-image: url("../images/chronologie/decisions.webp");
+}
+
+.history-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 17, 18, .95),
+        rgba(16, 17, 18, .7) 55%,
+        rgba(16, 17, 18, .45)
+    );
+}
+
+.history-hero-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: inherit;
+    padding-block: 2rem;
+    gap: 4rem;
+}
+
+.history-hero-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    color: var(--text-secondary);
+}
+
+.history-hero-content {
+    max-width: 1150px;
+    padding-block: 3rem;
+}
+
+.history-hero h1 {
+    margin-block: 1.5rem;
+    font-size: clamp(3rem, 8vw, 8.5rem);
+}
+
+.history-hero h1 span {
+    display: block;
+    color: var(--amber);
+}
+
+.history-hero-content > p:not(.eyebrow) {
+    max-width: 650px;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+.history-hero-stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: clamp(1.5rem, 5vw, 5rem);
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+}
+
+.history-hero-stats div {
+    display: flex;
+    flex-direction: column;
+    gap: .5rem;
+}
+
+.history-hero-stats strong {
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    line-height: 1;
+    color: var(--amber);
+}
+
+.history-hero-stats span {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--text-secondary);
+}
+
+
+/* ========================================
+   NAVIGATION ENTRE LES PÉRIODES
+   ======================================== */
+
+.history-period-navigation {
+    background: var(--carbon);
+    border-block: 1px solid var(--border);
+}
+
+.history-period-navigation .container {
+    display: flex;
+}
+
+.history-period-navigation a {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    padding: 1.75rem;
+    border-right: 1px solid var(--border);
+    font-family: var(--font-heading);
+    font-weight: 600;
+    transition: background-color 200ms ease;
+}
+
+.history-period-navigation a:first-child {
+    border-left: 1px solid var(--border);
+}
+
+.history-period-navigation a span {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--amber);
+}
+
+.history-period-navigation a:hover {
+    background: var(--obsidian);
+}
+
+
+/* ========================================
+   COUVERTURES HISTORIQUES
+   ======================================== */
+
+.history-period {
+    padding-block: clamp(4rem, 9vw, 9rem);
+}
+
+.history-period:nth-of-type(odd) {
+    background: var(--carbon);
+}
+
+.period-cover {
+    position: relative;
+    isolation: isolate;
+    min-height: 500px;
+    overflow: hidden;
+    background: var(--obsidian);
+}
+
+.period-cover > img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.period-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(
+        90deg,
+        rgba(16, 17, 18, .96),
+        rgba(16, 17, 18, .65) 60%,
+        rgba(16, 17, 18, .25)
+    );
+}
+
+.period-cover-content {
+    min-height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 5rem;
+    padding: clamp(1.5rem, 5vw, 5rem);
+}
+
+.period-cover-top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    color: var(--amber);
+}
+
+.period-cover h2 {
+    max-width: 1000px;
+    font-size: clamp(3rem, 7vw, 7rem);
+    margin-block: 1rem;
+}
+
+.period-description {
+    max-width: 650px;
+    color: var(--porcelain);
+}
+
+#precedents .period-cover > img {
+    object-position: center 35%;
+}
+
+#prise-de-conscience .period-cover > img {
+    object-position: 65% center;
+}
+
+#decisions .period-cover > img {
+    object-position: center;
+}
+
+
+/* ========================================
+   AXE HISTORIQUE
+   ======================================== */
+
+.history-axis {
+    position: relative;
+    list-style: none;
+    padding: 5rem 0 0;
+    margin: 0;
+}
+
+.history-axis::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: linear-gradient(
+        var(--amber),
+        var(--titanium)
+    );
+}
+
+.history-event {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr)
+                           minmax(0, 1fr);
+    gap: 5rem;
+    align-items: start;
+    padding-bottom: 5rem;
+}
+
+.history-event:last-child {
+    padding-bottom: 0;
+}
+
+.history-event::before {
+    content: "";
+    position: absolute;
+    top: 1.5rem;
+    left: 50%;
+    width: 13px;
+    height: 13px;
+    border: 3px solid var(--amber);
+    border-radius: 50%;
+    background: var(--obsidian);
+    transform: translateX(-50%);
+}
+
+.history-date {
+    display: flex;
+    flex-direction: column;
+    gap: .75rem;
+    padding-top: 1rem;
+    text-align: right;
+}
+
+.history-date > span {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--titanium);
+}
+
+.history-date time {
+    font-family: var(--font-heading);
+    font-size: clamp(2rem, 4.5vw, 5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -.05em;
+    color: var(--amber);
+}
+
+.history-event:nth-child(even) .history-date {
+    grid-column: 2;
+    grid-row: 1;
+    text-align: left;
+}
+
+.history-event:nth-child(even) .history-card {
+    grid-column: 1;
+    grid-row: 1;
+}
+
+
+/* ========================================
+   DOSSIERS HISTORIQUES
+   ======================================== */
+
+.history-card {
+    min-width: 0;
+    background: var(--porcelain);
+    color: var(--obsidian);
+    overflow: hidden;
+    border-top: 3px solid var(--amber);
+}
+
+.history-event-photo img {
+    width: 100%;
+    max-height: 400px;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
+.history-event-photo figcaption {
+    padding: .8rem 1.25rem;
+    background: #e3e1dc;
+    font-size: .7rem;
+    color: #505458;
+}
+
+.history-card-content {
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.history-category {
+    font-family: var(--font-mono);
+    font-size: .65rem;
+    color: #756957;
+}
+
+.history-card h3 {
+    margin-block: 1rem;
+    font-size: clamp(1.6rem, 3vw, 2.8rem);
+}
+
+.history-description {
+    color: #414548;
+    font-size: .95rem;
+}
+
+.history-status {
+    display: inline-block;
+    margin-block: 1.5rem;
+    padding: .5rem .75rem;
+    border: 1px solid #756957;
+    color: #756957;
+    font-family: var(--font-mono);
+    font-size: .65rem;
+}
+
+.pending-event .history-status {
+    border-color: #9c3e30;
+    color: #9c3e30;
+}
+
+.history-analysis {
+    border-top: 1px solid #c5c6c3;
+}
+
+.history-analysis summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding-top: 1.25rem;
+    list-style: none;
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.history-analysis summary::-webkit-details-marker {
+    display: none;
+}
+
+.history-analysis summary span {
+    color: #756957;
+    font-size: 1.5rem;
+    transition: transform 200ms ease;
+}
+
+.history-analysis[open] summary span {
+    transform: rotate(45deg);
+}
+
+.history-analysis p {
+    margin-block: 1rem;
+    font-size: .9rem;
+    color: #505458;
+}
+
+.history-analysis a {
+    color: #756957;
+    font-size: .85rem;
+    text-decoration: underline;
+    text-underline-offset: .25em;
+}
+
+
+/* ========================================
+   CHIFFRES CLÉS
+   ======================================== */
+
+.history-stat {
+    margin-top: 1.5rem;
+    padding: 1.5rem;
+    background: var(--obsidian);
+    color: var(--porcelain);
+}
+
+.history-stat strong {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    line-height: 1.1;
+    color: var(--amber);
+}
+
+.history-stat p {
+    margin-top: .75rem;
+    font-size: .75rem;
+    color: var(--text-secondary);
+}
+
+
+/* ========================================
+   SYNTHÈSE HISTORIQUE
+   ======================================== */
+
+.history-conclusion {
+    padding-block: clamp(4rem, 9vw, 9rem);
+    background: var(--porcelain);
+    color: var(--obsidian);
+}
+
+.history-conclusion h2 {
+    font-size: clamp(3rem, 7vw, 7rem);
+    margin-block: 1.5rem;
+}
+
+.history-conclusion h2 span {
+    display: block;
+    color: #777a7d;
+}
+
+.history-conclusion-intro {
+    max-width: 800px;
+}
+
+.history-lessons {
+    display: flex;
+    gap: 1.5rem;
+    margin-block: 4rem;
+}
+
+.history-lessons article {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: clamp(1.5rem, 3vw, 3rem);
+    background: var(--obsidian);
+    color: var(--porcelain);
+    border-top: 3px solid var(--amber);
+}
+
+.history-lessons article > span {
+    font-family: var(--font-mono);
+    color: var(--amber);
+    font-size: .75rem;
+}
+
+.history-lessons h3 {
+    margin-block: 1.5rem 1rem;
+}
+
+.history-lessons p {
+    color: var(--text-secondary);
+    font-size: .9rem;
+}
+
+.history-methodology {
+    padding: 2rem;
+    border-left: 3px solid #756957;
+    background: #e3e1dc;
+}
+
+.history-methodology p {
+    margin-top: 1rem;
+    font-size: .9rem;
+}
+
+.history-next {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    padding-top: 4rem;
+    margin-top: 4rem;
+    border-top: 1px solid #c5c6c3;
+}
+
+.history-next h3 {
+    margin-block: 1rem;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.history-next .btn {
+    flex-shrink: 0;
+}
+
+
+/* ========================================
+   RESPONSIVE — TABLETTES
+   ======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .history-hero {
+        min-height: calc(100svh - 72px);
+    }
+
+    .history-event {
+        gap: 3rem;
+    }
+
+    .period-cover {
+        min-height: 420px;
+    }
+
+    .history-lessons {
+        flex-direction: column;
+    }
+
+    .history-next {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .history-period-navigation a {
+        padding: 1.25rem;
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE — SMARTPHONES
+   ======================================== */
+
+@media screen and (max-width: 600px) {
+
+    .history-hero-mosaic {
+        grid-template-columns: 1fr;
+    }
+
+    .history-hero-mosaic div:nth-child(1),
+    .history-hero-mosaic div:nth-child(3) {
+        display: none;
+    }
+
+    .history-hero::after {
+        background: linear-gradient(
+            0deg,
+            rgba(16, 17, 18, .98),
+            rgba(16, 17, 18, .7)
+        );
+    }
+
+    .history-hero-inner {
+        gap: 2rem;
+    }
+
+    .history-hero h1 {
+        font-size: clamp(2.7rem, 10vw, 4.5rem);
+    }
+
+    .history-hero-content {
+        padding-block: 2rem;
+    }
+
+    .history-period-navigation .container {
+        flex-direction: column;
+    }
+
+    .history-period-navigation a,
+    .history-period-navigation a:first-child {
+        border: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .period-cover {
+        min-height: 360px;
+    }
+
+    .period-cover h2 {
+        font-size: clamp(2.5rem, 9vw, 4rem);
+    }
+
+    .period-cover::after {
+        background: linear-gradient(
+            0deg,
+            rgba(16, 17, 18, .98),
+            rgba(16, 17, 18, .5)
+        );
+    }
+
+    .history-axis {
+        padding-top: 3rem;
+    }
+
+    .history-axis::before {
+        left: 8px;
+    }
+
+    .history-event {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        padding-left: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    .history-event::before {
+        left: 8px;
+    }
+
+    .history-date,
+    .history-event:nth-child(even) .history-date {
+        text-align: left;
+    }
+
+    .history-card {
+        width: 100%;
+    }
+
+    .history-date time {
+        font-size: 2.5rem;
+    }
+
+    .history-methodology {
+        padding: 1.25rem;
+    }
+
+    .history-next .btn {
+        width: 100%;
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .history-analysis summary span {
+        transition: none;
+    }
+}

@@ -1,0 +1,31 @@
+# System files
+.DS_Store
+Thumbs.db
+.directory
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Local environments and testing
+.venv/
+__pycache__/
+screenshots/
+test-results/
+playwright-report/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Environment configuration
+.env
+.env.*

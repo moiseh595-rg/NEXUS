@@ -1,0 +1,182 @@
+
+/* ========================================
+   NEXUS — PIED DE PAGE
+   ======================================== */
+
+.site-footer {
+    background: #101112;
+    color: var(--porcelain);
+    padding-block: 4rem 2rem;
+    border-top: 1px solid var(--border);
+}
+
+.footer-topline {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    color: var(--titanium);
+}
+
+.footer-topline a:hover {
+    color: var(--amber);
+}
+
+.footer-identity {
+    display: flex;
+    flex-direction: column;
+    padding-block: 3rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.footer-wordmark {
+    font-family: var(--font-heading);
+    font-size: clamp(4rem, 19vw, 18rem);
+    font-weight: 700;
+    line-height: .9;
+    letter-spacing: -.08em;
+}
+
+.footer-wordmark span {
+    color: var(--amber);
+}
+
+.footer-identity p {
+    margin-top: 2rem;
+    color: var(--titanium);
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    gap: 3rem;
+    padding-block: 4rem;
+}
+
+.footer-main h2 {
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .12em;
+    color: var(--amber);
+    margin-bottom: 1.5rem;
+}
+
+.footer-main p {
+    color: var(--text-secondary);
+    font-size: .9rem;
+}
+
+.footer-main ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1rem;
+}
+
+.footer-main li {
+    margin-bottom: .7rem;
+}
+
+.footer-main a {
+    color: var(--text-secondary);
+    font-size: .9rem;
+    transition: color .2s ease;
+}
+
+.footer-main a:hover {
+    color: var(--amber);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    border-top: 1px solid var(--border);
+    padding-top: 2rem;
+}
+
+.footer-signature {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.footer-signature img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.footer-signature div,
+.footer-version {
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-signature span,
+.footer-version,
+.footer-bottom > p {
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--titanium);
+}
+
+.footer-signature strong {
+    font-size: .95rem;
+    font-weight: 600;
+}
+
+.footer-version {
+    text-align: right;
+}
+
+/* Tablettes */
+
+@media (max-width: 900px) {
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 2.5rem;
+    }
+}
+
+/* Smartphones */
+
+@media (max-width: 600px) {
+    .site-footer {
+        padding-block: 2rem;
+    }
+
+    .footer-main {
+        gap: 2rem 1rem;
+        padding-block: 2.5rem;
+    }
+
+    .footer-about,
+    .footer-main section:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-version {
+        text-align: left;
+    }
+}
+
+
+/* Slogan du footer */
+
+.footer-tagline span {
+    display: block;
+}

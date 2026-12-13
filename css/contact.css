@@ -1,0 +1,625 @@
+
+/* =========================================
+   CONTACT — INTRODUCTION
+   ========================================= */
+
+.contact-hero {
+    overflow: hidden;
+    background:
+        radial-gradient(
+            ellipse at 80% 50%,
+            rgba(196, 182, 156, .08),
+            transparent 55%
+        ),
+        var(--obsidian);
+}
+
+.contact-topline,
+.contact-bottomline {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-block: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--text-secondary);
+}
+
+.contact-topline {
+    border-bottom: 1px solid var(--border);
+}
+
+.contact-bottomline {
+    border-top: 1px solid var(--border);
+}
+
+.contact-hero-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    align-items: center;
+    gap: 4rem;
+    min-height: 65svh;
+    padding-block: 5rem;
+}
+
+.contact-introduction h1 {
+    font-size: clamp(4rem, 8vw, 8rem);
+    margin-block: 1.5rem;
+}
+
+.contact-introduction h1 span {
+    display: block;
+    color: var(--amber);
+}
+
+.contact-description {
+    max-width: 550px;
+    color: var(--text-secondary);
+    margin-bottom: 2rem;
+}
+
+
+/* =========================================
+   ILLUSTRATION CSS
+   ========================================= */
+
+.contact-symbol {
+    position: relative;
+    width: 100%;
+    max-width: 440px;
+    aspect-ratio: 1;
+    margin-inline: auto;
+    display: grid;
+    place-items: center;
+}
+
+.contact-orbit {
+    position: absolute;
+    border: 1px solid rgba(196, 182, 156, .35);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    inset: 5%;
+}
+
+.orbit-two {
+    inset: 15%;
+    border-style: dashed;
+    animation: contact-rotation 45s linear infinite;
+}
+
+.orbit-three {
+    inset: 25%;
+    border-color: var(--border);
+}
+
+.contact-core {
+    position: relative;
+    z-index: 1;
+    font-family: var(--font-heading);
+    font-size: clamp(7rem, 15vw, 13rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--amber);
+}
+
+.orbit-label {
+    position: absolute;
+    z-index: 2;
+    padding: .5rem .75rem;
+    background: var(--obsidian);
+    border: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: .65rem;
+    color: var(--text-secondary);
+}
+
+.orbit-label-one {
+    top: 10%;
+    left: 10%;
+}
+
+.orbit-label-two {
+    top: 48%;
+    right: 0;
+}
+
+.orbit-label-three {
+    bottom: 10%;
+    left: 15%;
+}
+
+@keyframes contact-rotation {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   STRUCTURE DU FORMULAIRE
+   ========================================= */
+
+.contact-section {
+    background: var(--porcelain);
+    color: var(--obsidian);
+    padding-block: clamp(4rem, 8vw, 8rem);
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: minmax(0, .8fr) minmax(0, 1.4fr);
+    align-items: start;
+    gap: clamp(2rem, 5vw, 6rem);
+}
+
+.contact-sidebar .eyebrow {
+    color: #756957;
+}
+
+.contact-sidebar h2 {
+    margin-block: 1.5rem;
+}
+
+.contact-sidebar h2 span {
+    display: block;
+    color: #756957;
+}
+
+.contact-sidebar > p:not(.eyebrow) {
+    color: #505458;
+}
+
+.contact-reasons {
+    display: flex;
+    flex-direction: column;
+    margin-block: 3rem;
+}
+
+.contact-reasons article {
+    display: flex;
+    gap: 1.5rem;
+    padding-block: 1.5rem;
+    border-top: 1px solid #c5c6c3;
+}
+
+.contact-reasons article > span {
+    font-family: var(--font-mono);
+    color: #756957;
+    font-size: .85rem;
+}
+
+.contact-reasons h3 {
+    font-size: 1.35rem;
+    margin-bottom: .5rem;
+}
+
+.contact-reasons p {
+    font-size: .9rem;
+    color: #505458;
+}
+
+.contact-note {
+    background: #e6e4df;
+    padding: 1.5rem;
+    border-left: 3px solid #756957;
+}
+
+.contact-note p:last-child {
+    margin-top: .75rem;
+    font-size: .9rem;
+}
+
+
+/* =========================================
+   PANNEAU PRINCIPAL
+   ========================================= */
+
+.contact-form-panel {
+    min-width: 0;
+    background: var(--obsidian);
+    color: var(--porcelain);
+    padding: clamp(1.5rem, 4vw, 3.5rem);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .12);
+}
+
+.form-panel-header {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.form-panel-header > span {
+    color: var(--amber);
+    font-family: var(--font-mono);
+    font-size: .7rem;
+}
+
+.form-panel-header h3 {
+    margin-block: 1rem;
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+}
+
+.form-panel-header p {
+    color: var(--text-secondary);
+    font-size: .85rem;
+}
+
+.form-demo-notice {
+    margin-top: 2rem;
+    padding: 1.25rem;
+    background: rgba(196, 182, 156, .08);
+    border-left: 3px solid var(--amber);
+}
+
+.form-demo-notice strong {
+    color: var(--amber);
+}
+
+.form-demo-notice p {
+    margin-top: .5rem;
+    color: var(--text-secondary);
+    font-size: .85rem;
+}
+
+
+/* =========================================
+   FIELDSETS ET CHAMPS
+   ========================================= */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    margin-top: 2.5rem;
+}
+
+.contact-form fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    min-width: 0;
+    margin: 0;
+    padding: 1.5rem 0 0;
+    border: 0;
+    border-top: 1px solid var(--border);
+}
+
+.contact-form legend {
+    padding-right: 1rem;
+    font-family: var(--font-heading);
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.contact-form legend span {
+    margin-right: .75rem;
+    color: var(--amber);
+    font-family: var(--font-mono);
+    font-size: .8rem;
+}
+
+.form-row {
+    display: flex;
+    gap: 1.25rem;
+}
+
+.form-row > .form-field {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    gap: .6rem;
+}
+
+.form-field label {
+    font-size: .85rem;
+    font-weight: 600;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    min-width: 0;
+    padding: .95rem 1rem;
+    background: var(--carbon);
+    color: var(--porcelain);
+    border: 1px solid #51565b;
+    border-radius: 0;
+    font-size: .9rem;
+    color-scheme: dark;
+    transition:
+        border-color 200ms ease,
+        background-color 200ms ease;
+}
+
+.form-field input:hover,
+.form-field select:hover,
+.form-field textarea:hover {
+    border-color: var(--titanium);
+}
+
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--amber);
+    background-color: #242629;
+}
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
+    color: #a4a8ad;
+}
+
+.form-field textarea {
+    resize: vertical;
+    min-height: 160px;
+}
+
+.form-field small,
+.field-help {
+    font-size: .75rem;
+    color: var(--text-secondary);
+}
+
+.field-description {
+    font-size: .9rem;
+}
+
+.field-help {
+    margin-top: -1rem;
+}
+
+
+/* =========================================
+   VALIDATION NATIVE
+   ========================================= */
+
+.form-field input:user-valid,
+.form-field select:user-valid,
+.form-field textarea:user-valid {
+    border-color: #82b99a;
+}
+
+.form-field input:user-invalid,
+.form-field select:user-invalid,
+.form-field textarea:user-invalid {
+    border-color: #e58b79;
+}
+
+
+/* =========================================
+   CASES À COCHER
+   ========================================= */
+
+.checkbox-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+}
+
+.checkbox-option {
+    display: flex;
+    align-items: center;
+    gap: .75rem;
+    padding: 1rem;
+    border: 1px solid var(--border);
+    background: var(--carbon);
+    font-size: .8rem;
+    cursor: pointer;
+    transition:
+        border-color 200ms ease,
+        background-color 200ms ease;
+}
+
+.checkbox-option:hover {
+    border-color: var(--amber);
+}
+
+.checkbox-option:has(input:checked) {
+    border-color: var(--amber);
+    background: rgba(196, 182, 156, .09);
+}
+
+.contact-form input[type="checkbox"] {
+    flex-shrink: 0;
+    width: 18px;
+    height: 18px;
+    margin: 0;
+    accent-color: var(--amber);
+    cursor: pointer;
+}
+
+
+/* =========================================
+   ENVOI
+   ========================================= */
+
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+}
+
+.demo-confirmation {
+    display: flex;
+    align-items: flex-start;
+    gap: .75rem;
+    font-size: .85rem;
+    color: var(--text-secondary);
+    cursor: pointer;
+}
+
+.demo-confirmation input {
+    margin-top: 4px !important;
+}
+
+.form-actions .btn {
+    width: 100%;
+    justify-content: space-between;
+    cursor: pointer;
+    text-align: left;
+}
+
+.form-reset {
+    align-self: center;
+    padding: .5rem;
+    border: 0;
+    background: transparent;
+    color: var(--text-secondary);
+    font-size: .75rem;
+    text-decoration: underline;
+    text-underline-offset: .3em;
+    cursor: pointer;
+}
+
+.form-reset:hover {
+    color: var(--amber);
+}
+
+
+/* =========================================
+   CONCLUSION
+   ========================================= */
+
+.contact-closing {
+    padding-block: clamp(5rem, 10vw, 10rem);
+    text-align: center;
+    background: var(--obsidian);
+}
+
+.contact-closing h2 {
+    margin-block: 1.5rem 2rem;
+}
+
+.contact-closing h2 span {
+    display: block;
+    color: var(--amber);
+}
+
+.contact-closing p:not(.eyebrow) {
+    max-width: 700px;
+    margin-inline: auto;
+    color: var(--text-secondary);
+}
+
+.closing-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2.5rem;
+}
+
+
+/* =========================================
+   PAGE ACTIVE
+   ========================================= */
+
+.nav-contact.active {
+    background: var(--amber);
+    color: var(--obsidian);
+}
+
+
+/* =========================================
+   RESPONSIVE
+   ========================================= */
+
+@media screen and (max-width: 900px) {
+
+    .contact-hero-layout {
+        grid-template-columns: 1fr;
+        min-height: auto;
+        gap: 2rem;
+    }
+
+    .contact-symbol {
+        max-width: 340px;
+    }
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-sidebar {
+        max-width: 760px;
+    }
+
+    .contact-reasons {
+        margin-block: 2rem;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .contact-hero-layout {
+        padding-block: 3rem;
+    }
+
+    .contact-introduction h1 {
+        font-size: clamp(2.8rem, 11vw, 4.5rem);
+    }
+
+    .contact-symbol {
+        max-width: 260px;
+    }
+
+    .orbit-label {
+        font-size: .55rem;
+    }
+
+    .contact-topline,
+    .contact-bottomline {
+        font-size: .6rem;
+    }
+
+    .contact-form-panel {
+        padding: 1.25rem;
+    }
+
+    .form-row {
+        flex-direction: column;
+    }
+
+    .checkbox-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        font-size: 1rem;
+    }
+
+    .contact-form legend {
+        font-size: 1rem;
+    }
+
+    .closing-actions {
+        flex-direction: column;
+    }
+
+    .closing-actions .btn {
+        width: 100%;
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .orbit-two {
+        animation: none;
+    }
+}

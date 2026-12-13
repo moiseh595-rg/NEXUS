@@ -1,0 +1,2341 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="NEXUS explore les conséquences sociales et
+          technologiques de la domination des GAFAM.">
+
+    <meta name="theme-color" content="#101112">
+
+    <title>Société et technologie — NEXUS</title>
+
+    <link rel="icon" type="image/svg+xml"
+          href="favicon/favicon.svg">
+
+    <link rel="icon" type="image/png" sizes="32x32"
+          href="favicon/favicon-32.png">
+
+    <link rel="icon" type="image/png" sizes="16x16"
+          href="favicon/favicon-16.png">
+
+    <link rel="shortcut icon" href="favicon/favicon.ico">
+
+    <link rel="apple-touch-icon" sizes="180x180"
+          href="favicon/favicon-180.png">
+
+    <link rel="manifest" href="favicon/manifest.json">
+
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/navigation.css">
+    <link rel="stylesheet" href="css/articles.css">
+    <link rel="stylesheet" href="css/societe.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/footer.css">
+
+</head>
+
+<body id="haut-de-page">
+
+    <a class="skip-link" href="#contenu">
+        Aller au contenu
+    </a>
+
+<header class="site-header">
+
+        <nav class="navigation container" aria-label="Navigation principale">
+
+            <a href="index.html" class="brand">
+                NEX<span>U</span>S<span class="brand-dot">.</span>
+            </a>
+
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <label for="menu-toggle" class="burger">
+                <span class="burger-text">Menu</span>
+                <span class="burger-lines" aria-hidden="true"></span>
+            </label>
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html" class="nav-link">
+                        Accueil
+                    </a>
+                </li>
+
+                <li class="dropdown">
+
+                    <details class="nav-dropdown">
+
+                        <summary class="nav-link active">
+                            Le dossier
+                            <span class="dropdown-arrow" aria-hidden="true"></span>
+                        </summary>
+
+                        <ul class="dropdown-menu">
+
+                            <li>
+                                <a href="economie.html">
+                                    <span class="nav-number">01</span>
+                                    Économie
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="economie.html#concentration">
+                                    Concentration du marché
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="politique.html">
+                                    <span class="nav-number">02</span>
+                                    Politique et droit
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="politique.html#regulation">
+                                    Régulation du numérique
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="societe.html" aria-current="page">
+                                    <span class="nav-number">03</span>
+                                    Société et technologie
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="societe.html#donnees">
+                                    Données personnelles
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </details>
+
+                </li>
+
+                <li>
+                    <a href="chronologie.html" class="nav-link">
+                        Chronologie
+                    </a>
+                </li>
+
+                <li>
+                    <a href="sources.html" class="nav-link">
+                        Sources
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html" class="nav-contact">
+                        Contact
+                        <span aria-hidden="true">↗</span>
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <main id="contenu">
+
+        <!-- CHAPITRE 01 — INTRODUCTION -->
+
+        <section class="article-hero society-hero"
+                 aria-labelledby="society-title">
+
+            <div class="article-hero-photo"
+                 aria-hidden="true"></div>
+
+            <div class="article-hero-overlay"
+                 aria-hidden="true"></div>
+
+            <div class="container article-hero-inner">
+
+                <div class="article-hero-top">
+                    <span>DOSSIER 001 / SOCIÉTÉ ET TECHNOLOGIE</span>
+                    <span>INVESTIGATION 03 — 03</span>
+                </div>
+
+                <div class="article-hero-content">
+
+                    <p class="eyebrow">
+                        Dimension sociétale et technologique
+                    </p>
+
+                    <h1 id="society-title">
+                        Connectés.
+                        <span>Mais à quel prix ?</span>
+                    </h1>
+
+                    <p class="article-hero-description">
+                        Communiquer, apprendre, travailler,
+                        se divertir. Les plateformes numériques
+                        accompagnent nos activités quotidiennes.
+                        Mais que signifie cette concentration
+                        pour notre liberté de choix ?
+                    </p>
+
+                    <a class="btn btn-primary"
+                       href="#quotidien">
+                        Explorer notre quotidien
+                        <span aria-hidden="true">↓</span>
+                    </a>
+
+                </div>
+
+                <div class="article-hero-bottom">
+                    <span>USAGES · DONNÉES · LIBERTÉ</span>
+                    <span>01 / 07</span>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- NAVIGATION INTERNE -->
+
+        <nav class="chapter-navigation"
+             aria-label="Chapitres de l'investigation">
+
+            <div class="container">
+
+                <ul>
+                    <li><a href="#quotidien">01. Quotidien</a></li>
+                    <li><a href="#algorithmes">02. Algorithmes</a></li>
+                    <li><a href="#donnees">03. Données</a></li>
+                    <li><a href="#interoperabilite">04. Interopérabilité</a></li>
+                    <li><a href="#consequences">05. Conséquences</a></li>
+                    <li><a href="#synthese">06. Synthèse</a></li>
+                </ul>
+
+            </div>
+
+        </nav>
+
+
+        <!-- CHAPITRE 02 — LE QUOTIDIEN -->
+
+        <section class="article-chapter section-light"
+                 id="quotidien"
+                 aria-labelledby="daily-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 02 / 07</span>
+                    <span>IMMERSION — VIE QUOTIDIENNE</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Une journée ordinaire
+                        </p>
+
+                        <h2 id="daily-title">
+                            24 heures.
+                            <span>Toujours connectés.</span>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Les services numériques interviennent
+                        dans de nombreuses activités ordinaires.
+                        Suivons une journée fictive pour comprendre
+                        les différentes formes de dépendance
+                        aux plateformes.
+                    </p>
+
+                </div>
+
+                <div class="daily-experience">
+
+                    <aside class="daily-identity">
+
+                        <p class="eyebrow">
+                            NEXUS / EXPÉRIENCE 03
+                        </p>
+
+                        <div class="daily-clock"
+                             aria-hidden="true">
+
+                            <span class="clock-hand clock-hour"></span>
+                            <span class="clock-hand clock-minute"></span>
+                            <span class="clock-centre"></span>
+
+                            <span class="clock-number clock-top">12</span>
+                            <span class="clock-number clock-right">3</span>
+                            <span class="clock-number clock-bottom">6</span>
+                            <span class="clock-number clock-left">9</span>
+
+                        </div>
+
+                        <div class="daily-number">
+                            24<span>H</span>
+                        </div>
+
+                        <h3>Une journée numérique.</h3>
+
+                        <p>
+                            Six situations pour explorer
+                            les relations entre les utilisateurs
+                            et les plateformes.
+                        </p>
+
+                        <small>
+                            SCÉNARIO FICTIF — NON STATISTIQUE
+                        </small>
+
+                    </aside>
+
+                    <div class="daily-timeline">
+
+                        <details class="daily-event"
+                                 name="daily-journey" open>
+
+                            <summary>
+
+                                <time datetime="07:00">07:00</time>
+
+                                <span class="daily-event-title">
+                                    Le réveil numérique
+                                    <small>COMMUNICATION</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Consulter ses messages,
+                                    ses notifications et ses
+                                    réseaux sociaux.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    Lorsque les contacts utilisent
+                                    tous le même service, changer
+                                    de plateforme peut devenir
+                                    difficile.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="daily-event"
+                                 name="daily-journey">
+
+                            <summary>
+
+                                <time datetime="08:30">08:30</time>
+
+                                <span class="daily-event-title">
+                                    Trouver son chemin
+                                    <small>GÉOLOCALISATION</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Utiliser une application
+                                    de cartographie pour trouver
+                                    un itinéraire.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    Les services de localisation
+                                    facilitent les déplacements,
+                                    mais soulèvent aussi des
+                                    questions sur l'utilisation
+                                    des données de position.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="daily-event"
+                                 name="daily-journey">
+
+                            <summary>
+
+                                <time datetime="10:00">10:00</time>
+
+                                <span class="daily-event-title">
+                                    Travailler et apprendre
+                                    <small>INFRASTRUCTURE</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Rédiger un document,
+                                    effectuer une recherche
+                                    ou partager un fichier en ligne.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    Les formats de fichiers,
+                                    les comptes et les outils
+                                    collaboratifs peuvent rendre
+                                    le passage vers un autre
+                                    environnement plus complexe.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="daily-event"
+                                 name="daily-journey">
+
+                            <summary>
+
+                                <time datetime="12:30">12:30</time>
+
+                                <span class="daily-event-title">
+                                    Découvrir des contenus
+                                    <small>ALGORITHMES</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Parcourir un fil d'actualité
+                                    et découvrir des publications
+                                    recommandées.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    Les systèmes de recommandation
+                                    sélectionnent et organisent
+                                    les contenus visibles.
+                                    Leurs critères peuvent influencer
+                                    les informations découvertes.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="daily-event"
+                                 name="daily-journey">
+
+                            <summary>
+
+                                <time datetime="18:00">18:00</time>
+
+                                <span class="daily-event-title">
+                                    Acheter en ligne
+                                    <small>COMMERCE</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Comparer des produits
+                                    et commander sur une
+                                    place de marché numérique.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    L'ordre des résultats et
+                                    les recommandations peuvent
+                                    orienter les décisions d'achat.
+                                    La neutralité de la plateforme
+                                    devient alors une question
+                                    importante.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+
+                        <details class="daily-event"
+                                 name="daily-journey">
+
+                            <summary>
+
+                                <time datetime="22:00">22:00</time>
+
+                                <span class="daily-event-title">
+                                    Se divertir
+                                    <small>ATTENTION</small>
+                                </span>
+
+                                <span class="daily-plus"
+                                      aria-hidden="true">+</span>
+
+                            </summary>
+
+                            <div class="daily-event-content">
+
+                                <p>
+                                    Regarder des vidéos,
+                                    écouter de la musique
+                                    ou échanger avec ses proches.
+                                </p>
+
+                                <h3>L'enjeu</h3>
+
+                                <p>
+                                    La personnalisation peut
+                                    faciliter la découverte
+                                    de contenus, mais les objectifs
+                                    commerciaux des plateformes
+                                    ne correspondent pas toujours
+                                    aux préférences des utilisateurs.
+                                </p>
+
+                            </div>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+                <div class="daily-reflection">
+
+                    <p class="eyebrow">
+                        Question centrale
+                    </p>
+
+                    <h3>
+                        Utilisons-nous ces services par choix,
+                        par habitude ou par nécessité ?
+                    </h3>
+
+                    <p>
+                        La concentration numérique ne concerne
+                        pas uniquement les entreprises.
+                        Elle interroge également notre capacité
+                        à choisir les outils que nous utilisons.
+                    </p>
+
+                </div>
+
+                <aside class="chapter-evidence">
+
+                    <div>
+                        <p class="eyebrow">Cadre documentaire</p>
+                        <h3>Comprendre les mécanismes.</h3>
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Les effets de réseau, les conflits
+                            d'intérêts et les obstacles au changement
+                            de plateforme constituent des pistes
+                            d'analyse de cette dépendance.
+                        </p>
+
+                        <p>
+                            La journée présentée ici est une
+                            illustration pédagogique originale,
+                            et non le résultat d'une enquête
+                            statistique sur les usages.
+                        </p>
+
+                        <a href="sources.html#source-smart-cuts">
+                            NX-002 — Plateformes et conflits d'intérêts
+                        </a>
+
+                        <a href="sources.html#source-yale">
+                            NX-004 — Effets de réseau et alternatives
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    
+        <!-- ========================================
+             CHAPITRE 03 — LES ALGORITHMES
+             ======================================== -->
+
+        <section class="article-chapter section-dark"
+                 id="algorithmes"
+                 aria-labelledby="algorithm-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 03 / 07</span>
+                    <span>TECHNOLOGIE — RECOMMANDATIONS</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+                        <p class="eyebrow">Le pouvoir de sélectionner</p>
+
+                        <h2 id="algorithm-title">
+                            Qui décide
+                            <span>de ce que nous voyons ?</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Les plateformes numériques organisent
+                        une quantité considérable d'informations.
+                        Les algorithmes de recommandation
+                        participent à la sélection des contenus
+                        présentés aux utilisateurs.
+                    </p>
+
+                </div>
+
+                <div class="algorithm-lab">
+
+                    <div class="algorithm-lab-header">
+                        <span>NEXUS / LABORATOIRE NUMÉRIQUE</span>
+                        <span>SIMULATION 01</span>
+                    </div>
+
+                    <div class="algorithm-introduction">
+
+                        <p class="eyebrow">
+                            Expérience interactive
+                        </p>
+
+                        <h3>Une recherche. Trois résultats.</h3>
+
+                        <p>
+                            Imaginez une recherche portant sur
+                            les nouvelles technologies.
+                            Modifiez le critère de classement
+                            pour observer comment les résultats
+                            pourraient évoluer.
+                        </p>
+
+                    </div>
+
+                    <fieldset class="algorithm-controls">
+
+                        <legend>
+                            Choisir un objectif de recommandation
+                        </legend>
+
+                        <input type="radio"
+                               name="algorithm-mode"
+                               id="algorithm-relevance"
+                               checked>
+
+                        <input type="radio"
+                               name="algorithm-mode"
+                               id="algorithm-engagement">
+
+                        <input type="radio"
+                               name="algorithm-mode"
+                               id="algorithm-commercial">
+
+                        <div class="algorithm-options">
+
+                            <label for="algorithm-relevance">
+                                <span>01</span>
+                                Pertinence
+                            </label>
+
+                            <label for="algorithm-engagement">
+                                <span>02</span>
+                                Engagement
+                            </label>
+
+                            <label for="algorithm-commercial">
+                                <span>03</span>
+                                Intérêt commercial
+                            </label>
+
+                        </div>
+
+                        <div class="algorithm-display">
+
+                            <div class="algorithm-search">
+                                <span aria-hidden="true">⌕</span>
+                                Les nouvelles technologies
+                            </div>
+
+                            <!-- MODE 01 -->
+
+                            <div class="algorithm-state relevance-state">
+
+                                <p class="algorithm-state-label">
+                                    CLASSEMENT PAR PERTINENCE
+                                </p>
+
+                                <ol class="algorithm-results">
+
+                                    <li>
+                                        <span class="result-category">
+                                            ANALYSE
+                                        </span>
+
+                                        <h4>
+                                            Comprendre les technologies
+                                            émergentes
+                                        </h4>
+
+                                        <p>
+                                            Une présentation détaillée
+                                            des innovations numériques.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            ACTUALITÉ
+                                        </span>
+
+                                        <h4>
+                                            Les innovations qui
+                                            transforment notre quotidien
+                                        </h4>
+
+                                        <p>
+                                            Un aperçu des évolutions
+                                            technologiques récentes.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            COMMERCE
+                                        </span>
+
+                                        <h4>
+                                            Découvrez les nouveaux
+                                            appareils connectés
+                                        </h4>
+
+                                        <p>
+                                            Une sélection de produits
+                                            disponibles à l'achat.
+                                        </p>
+                                    </li>
+
+                                </ol>
+
+                                <p class="algorithm-explanation">
+                                    Dans ce scénario, les contenus
+                                    les plus directement liés à la
+                                    recherche sont prioritaires.
+                                </p>
+
+                            </div>
+
+                            <!-- MODE 02 -->
+
+                            <div class="algorithm-state engagement-state">
+
+                                <p class="algorithm-state-label">
+                                    CLASSEMENT PAR ENGAGEMENT
+                                </p>
+
+                                <ol class="algorithm-results">
+
+                                    <li>
+                                        <span class="result-category">
+                                            ACTUALITÉ
+                                        </span>
+
+                                        <h4>
+                                            Les innovations qui
+                                            transforment notre quotidien
+                                        </h4>
+
+                                        <p>
+                                            Un contenu susceptible
+                                            de susciter des réactions
+                                            et des discussions.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            COMMERCE
+                                        </span>
+
+                                        <h4>
+                                            Découvrez les nouveaux
+                                            appareils connectés
+                                        </h4>
+
+                                        <p>
+                                            Des produits susceptibles
+                                            d'attirer l'attention.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            ANALYSE
+                                        </span>
+
+                                        <h4>
+                                            Comprendre les technologies
+                                            émergentes
+                                        </h4>
+
+                                        <p>
+                                            Un contenu approfondi
+                                            moins immédiatement attractif
+                                            dans ce scénario fictif.
+                                        </p>
+                                    </li>
+
+                                </ol>
+
+                                <p class="algorithm-explanation">
+                                    Ici, le classement privilégie
+                                    les contenus supposés générer
+                                    davantage d'interactions.
+                                </p>
+
+                            </div>
+
+                            <!-- MODE 03 -->
+
+                            <div class="algorithm-state commercial-state">
+
+                                <p class="algorithm-state-label">
+                                    CLASSEMENT PAR INTÉRÊT COMMERCIAL
+                                </p>
+
+                                <ol class="algorithm-results">
+
+                                    <li>
+                                        <span class="result-category">
+                                            COMMERCE
+                                        </span>
+
+                                        <h4>
+                                            Découvrez les nouveaux
+                                            appareils connectés
+                                        </h4>
+
+                                        <p>
+                                            Une offre commerciale
+                                            placée en première position.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            ACTUALITÉ
+                                        </span>
+
+                                        <h4>
+                                            Les innovations qui
+                                            transforment notre quotidien
+                                        </h4>
+
+                                        <p>
+                                            Un aperçu des évolutions
+                                            technologiques récentes.
+                                        </p>
+                                    </li>
+
+                                    <li>
+                                        <span class="result-category">
+                                            ANALYSE
+                                        </span>
+
+                                        <h4>
+                                            Comprendre les technologies
+                                            émergentes
+                                        </h4>
+
+                                        <p>
+                                            Une analyse informative
+                                            désormais moins visible.
+                                        </p>
+                                    </li>
+
+                                </ol>
+
+                                <p class="algorithm-explanation">
+                                    Dans ce scénario, un objectif
+                                    commercial influence la visibilité
+                                    des différents résultats.
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+                    <div class="algorithm-disclaimer">
+                        MODÈLE FICTIF — AUCUN ALGORITHME RÉEL
+                        NI DONNÉE UTILISATEUR
+                    </div>
+
+                </div>
+
+                <div class="algorithm-perspectives">
+
+                    <article>
+
+                        <p class="eyebrow">Les bénéfices</p>
+
+                        <h3>Une information plus accessible.</h3>
+
+                        <p>
+                            La recommandation peut faciliter
+                            la découverte de contenus pertinents
+                            et réduire le temps nécessaire
+                            pour trouver une information.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <p class="eyebrow">Les risques</p>
+
+                        <h3>Une visibilité moins indépendante.</h3>
+
+                        <p>
+                            Lorsque les intérêts commerciaux
+                            influencent le classement,
+                            certains contenus ou services
+                            peuvent bénéficier d'une visibilité
+                            disproportionnée.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <aside class="chapter-evidence">
+
+                    <div>
+                        <p class="eyebrow">Question de concurrence</p>
+                        <h3>La neutralité des recommandations.</h3>
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Lorsqu'une plateforme organise
+                            l'accès à des services tout en
+                            proposant ses propres offres,
+                            un conflit d'intérêts peut apparaître.
+                        </p>
+
+                        <p>
+                            Cette expérience distingue plusieurs
+                            objectifs possibles de classement.
+                            Elle ne démontre pas qu'une entreprise
+                            particulière utilise ces critères
+                            de cette manière.
+                        </p>
+
+                        <a href="economie.html#auto-preference">
+                            Revoir le mécanisme de l'auto-préférence
+                        </a>
+
+                        <a href="sources.html#source-smart-cuts">
+                            NX-002 — Cadre économique de l'analyse
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CHAPITRE 04 — DONNÉES PERSONNELLES
+             ======================================== -->
+
+        <section class="article-chapter section-light"
+                 id="donnees"
+                 aria-labelledby="data-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 04 / 07</span>
+                    <span>TECHNOLOGIE — DONNÉES PERSONNELLES</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            L'infrastructure invisible
+                        </p>
+
+                        <h2 id="data-title">
+                            L'envers
+                            <span>du clic.</span>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Une interaction numérique peut produire
+                        différentes informations. Selon le service,
+                        sa configuration et les autorisations
+                        accordées, certaines données peuvent être
+                        traitées pour fournir ou améliorer
+                        des fonctionnalités.
+                    </p>
+
+                </div>
+
+                <div class="data-network">
+
+                    <div class="data-network-header">
+                        <span>NEXUS / CARTOGRAPHIE NUMÉRIQUE</span>
+                        <span>MODÈLE CONCEPTUEL</span>
+                    </div>
+
+                    <div class="data-user">
+
+                        <div class="data-user-symbol"
+                             aria-hidden="true">
+                            <span></span>
+                        </div>
+
+                        <p class="eyebrow">Point de départ</p>
+
+                        <h3>L'utilisateur</h3>
+
+                        <p>
+                            Interagit avec un service numérique.
+                        </p>
+
+                    </div>
+
+                    <div class="data-flow-line"
+                         aria-hidden="true"></div>
+
+                    <div class="data-inputs">
+
+                        <details class="data-node">
+
+                            <summary>
+                                <span class="data-code">D01</span>
+                                Recherches
+                                <span aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Les termes recherchés peuvent
+                                renseigner sur les sujets
+                                qui intéressent un utilisateur.
+                            </p>
+
+                        </details>
+
+                        <details class="data-node">
+
+                            <summary>
+                                <span class="data-code">D02</span>
+                                Interactions
+                                <span aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Les clics, réactions et consultations
+                                peuvent contribuer à comprendre
+                                l'utilisation d'un service.
+                            </p>
+
+                        </details>
+
+                        <details class="data-node">
+
+                            <summary>
+                                <span class="data-code">D03</span>
+                                Localisation
+                                <span aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Certaines fonctionnalités utilisent
+                                des informations de localisation,
+                                selon les autorisations et
+                                les technologies employées.
+                            </p>
+
+                        </details>
+
+                        <details class="data-node">
+
+                            <summary>
+                                <span class="data-code">D04</span>
+                                Informations techniques
+                                <span aria-hidden="true">+</span>
+                            </summary>
+
+                            <p>
+                                Le navigateur, l'appareil et
+                                certains paramètres techniques
+                                peuvent contribuer au fonctionnement
+                                et à la sécurité du service.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                    <div class="data-flow-line"
+                         aria-hidden="true"></div>
+
+                    <div class="data-core">
+
+                        <div class="data-core-orbit"
+                             aria-hidden="true"></div>
+
+                        <p class="eyebrow">Traitement</p>
+
+                        <h3>La plateforme</h3>
+
+                        <p>
+                            Collecte éventuelle, traitement,
+                            stockage et utilisation des informations.
+                        </p>
+
+                    </div>
+
+                    <div class="data-flow-line"
+                         aria-hidden="true"></div>
+
+                    <div class="data-outputs">
+
+                        <article>
+                            <span>01</span>
+                            <h3>Personnalisation</h3>
+                            <p>
+                                Adapter certaines fonctionnalités
+                                ou recommandations.
+                            </p>
+                        </article>
+
+                        <article>
+                            <span>02</span>
+                            <h3>Analyse</h3>
+                            <p>
+                                Comprendre les usages et améliorer
+                                le fonctionnement du service.
+                            </p>
+                        </article>
+
+                        <article>
+                            <span>03</span>
+                            <h3>Publicité</h3>
+                            <p>
+                                Sélectionner des annonces selon
+                                les informations disponibles
+                                et les règles applicables.
+                            </p>
+                        </article>
+
+                    </div>
+
+                    <p class="data-network-caption">
+                        Ce schéma présente des possibilités
+                        générales de traitement. Toutes les
+                        plateformes ne collectent pas les mêmes
+                        informations et ne les utilisent pas
+                        aux mêmes fins.
+                    </p>
+
+                </div>
+
+                <div class="data-rights">
+
+                    <div class="data-rights-introduction">
+
+                        <p class="eyebrow">Protection des utilisateurs</p>
+
+                        <h3>Vos données. Vos droits.</h3>
+
+                        <p>
+                            Le règlement général sur la protection
+                            des données encadre le traitement
+                            des données personnelles dans
+                            l'Union européenne.
+                        </p>
+
+                    </div>
+
+                    <div class="data-rights-list">
+
+                        <details>
+
+                            <summary>Droit d'accès</summary>
+
+                            <p>
+                                Obtenir des informations sur
+                                les données personnelles traitées
+                                et accéder à ces données.
+                            </p>
+
+                        </details>
+
+                        <details>
+
+                            <summary>Droit de rectification</summary>
+
+                            <p>
+                                Demander la correction
+                                d'informations personnelles
+                                inexactes.
+                            </p>
+
+                        </details>
+
+                        <details>
+
+                            <summary>Droit à l'effacement</summary>
+
+                            <p>
+                                Demander la suppression de données
+                                personnelles lorsque les conditions
+                                prévues par le règlement sont réunies.
+                            </p>
+
+                        </details>
+
+                        <details>
+
+                            <summary>Droit à la portabilité</summary>
+
+                            <p>
+                                Récupérer certaines données
+                                dans un format structuré et
+                                réutilisable, lorsque les
+                                conditions légales sont remplies.
+                            </p>
+
+                        </details>
+
+                    </div>
+
+                </div>
+
+                <aside class="chapter-evidence">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Cadre juridique complémentaire
+                        </p>
+
+                        <h3>Le RGPD.</h3>
+
+                    </div>
+
+                    <div>
+
+                        <p>
+                            La protection des données personnelles
+                            et le droit de la concurrence répondent
+                            à des objectifs distincts.
+                            Leurs enjeux peuvent néanmoins
+                            se rejoindre lorsque l'accès aux
+                            données influence le pouvoir
+                            économique des plateformes.
+                        </p>
+
+                        <p>
+                            Le démantèlement d'une entreprise
+                            ne garantit pas, à lui seul,
+                            une meilleure protection des données.
+                        </p>
+
+                        <a href="sources.html#source-rgpd">
+                            Consulter le règlement européen
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+    
+        <!-- ========================================
+             CHAPITRE 05 — INTEROPÉRABILITÉ
+             ======================================== -->
+
+        <section class="article-chapter section-dark"
+                 id="interoperabilite"
+                 aria-labelledby="interoperability-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 05 / 07</span>
+                    <span>TECHNOLOGIE — ÉCOSYSTÈMES</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+                        <p class="eyebrow">
+                            Les frontières du numérique
+                        </p>
+
+                        <h2 id="interoperability-title">
+                            Des frontières
+                            <span>invisibles.</span>
+                        </h2>
+                    </div>
+
+                    <p>
+                        Changer de service numérique ne signifie
+                        pas toujours changer uniquement
+                        d'application. Les contacts, les fichiers
+                        et les habitudes peuvent constituer
+                        des obstacles au changement.
+                    </p>
+
+                </div>
+
+                <div class="ecosystem-lab">
+
+                    <div class="ecosystem-header">
+                        <span>NEXUS / ARCHITECTURE NUMÉRIQUE</span>
+                        <span>SIMULATION 02</span>
+                    </div>
+
+                    <h3>Deux architectures. Deux expériences.</h3>
+
+                    <p class="ecosystem-intro">
+                        Comparez deux modèles fictifs de services
+                        de messagerie. Dans le premier, les échanges
+                        entre plateformes sont impossibles.
+                        Dans le second, les services utilisent
+                        des mécanismes compatibles.
+                    </p>
+
+                    <fieldset class="ecosystem-controls">
+
+                        <legend>
+                            Sélectionner une architecture
+                        </legend>
+
+                        <input type="radio"
+                               name="ecosystem-mode"
+                               id="ecosystem-closed"
+                               checked>
+
+                        <input type="radio"
+                               name="ecosystem-mode"
+                               id="ecosystem-open">
+
+                        <div class="ecosystem-options">
+
+                            <label for="ecosystem-closed">
+                                <span>01</span>
+                                Écosystème fermé
+                            </label>
+
+                            <label for="ecosystem-open">
+                                <span>02</span>
+                                Écosystème interopérable
+                            </label>
+
+                        </div>
+
+                        <div class="ecosystem-display">
+
+                            <!-- ARCHITECTURE FERMÉE -->
+
+                            <div class="ecosystem-state closed-ecosystem">
+
+                                <p class="ecosystem-status">
+                                    COMMUNICATION ENTRE SERVICES
+                                    NON DISPONIBLE
+                                </p>
+
+                                <div class="ecosystem-diagram">
+
+                                    <article class="ecosystem-platform">
+
+                                        <span class="ecosystem-letter">A</span>
+
+                                        <h4>Service A</h4>
+
+                                        <div class="ecosystem-users"
+                                             aria-hidden="true">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <p>Utilisateurs du service A</p>
+
+                                    </article>
+
+                                    <div class="ecosystem-connection blocked">
+
+                                        <span aria-hidden="true">×</span>
+
+                                        <small>
+                                            Incompatibilité
+                                        </small>
+
+                                    </div>
+
+                                    <article class="ecosystem-platform">
+
+                                        <span class="ecosystem-letter">B</span>
+
+                                        <h4>Service B</h4>
+
+                                        <div class="ecosystem-users"
+                                             aria-hidden="true">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <p>Utilisateurs du service B</p>
+
+                                    </article>
+
+                                </div>
+
+                                <div class="ecosystem-explanation">
+
+                                    <h4>Une communication limitée.</h4>
+
+                                    <p>
+                                        Pour communiquer directement
+                                        avec les utilisateurs du
+                                        service B, un utilisateur
+                                        du service A doit disposer
+                                        d'un accès au service B
+                                        dans ce modèle.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+
+                            <!-- ARCHITECTURE INTEROPÉRABLE -->
+
+                            <div class="ecosystem-state open-ecosystem">
+
+                                <p class="ecosystem-status">
+                                    COMMUNICATION ENTRE SERVICES
+                                    DISPONIBLE
+                                </p>
+
+                                <div class="ecosystem-diagram">
+
+                                    <article class="ecosystem-platform">
+
+                                        <span class="ecosystem-letter">A</span>
+
+                                        <h4>Service A</h4>
+
+                                        <div class="ecosystem-users"
+                                             aria-hidden="true">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <p>Utilisateurs du service A</p>
+
+                                    </article>
+
+                                    <div class="ecosystem-connection connected">
+
+                                        <span aria-hidden="true">↔</span>
+
+                                        <small>
+                                            Interface compatible
+                                        </small>
+
+                                    </div>
+
+                                    <article class="ecosystem-platform">
+
+                                        <span class="ecosystem-letter">B</span>
+
+                                        <h4>Service B</h4>
+
+                                        <div class="ecosystem-users"
+                                             aria-hidden="true">
+                                            <span></span>
+                                            <span></span>
+                                            <span></span>
+                                        </div>
+
+                                        <p>Utilisateurs du service B</p>
+
+                                    </article>
+
+                                </div>
+
+                                <div class="ecosystem-explanation">
+
+                                    <h4>Une communication ouverte.</h4>
+
+                                    <p>
+                                        Les utilisateurs peuvent
+                                        communiquer entre les deux
+                                        services grâce à des
+                                        mécanismes compatibles,
+                                        sans nécessairement utiliser
+                                        la même application.
+                                    </p>
+
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </fieldset>
+
+                    <p class="ecosystem-disclaimer">
+                        MODÈLE CONCEPTUEL — SERVICES FICTIFS —
+                        AUCUNE COMMUNICATION RÉELLE
+                    </p>
+
+                </div>
+
+                <div class="interoperability-concepts">
+
+                    <article>
+
+                        <span class="concept-index">01</span>
+
+                        <h3>Interopérabilité</h3>
+
+                        <p>
+                            Capacité de différents systèmes
+                            à échanger des informations ou
+                            à fonctionner ensemble.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <span class="concept-index">02</span>
+
+                        <h3>Portabilité</h3>
+
+                        <p>
+                            Possibilité de récupérer et,
+                            selon les conditions applicables,
+                            de transférer certaines données
+                            vers un autre service.
+                        </p>
+
+                    </article>
+
+                    <article>
+
+                        <span class="concept-index">03</span>
+
+                        <h3>Verrouillage numérique</h3>
+
+                        <p>
+                            Situation dans laquelle les coûts
+                            ou les difficultés du changement
+                            limitent le choix d'un autre service.
+                        </p>
+
+                    </article>
+
+                </div>
+
+                <div class="interoperability-reflection">
+
+                    <p class="eyebrow">Une alternative à la séparation</p>
+
+                    <h3>
+                        Ouvrir les écosystèmes
+                        sans nécessairement diviser les entreprises.
+                    </h3>
+
+                    <p>
+                        L'interopérabilité peut réduire certains
+                        obstacles à la concurrence. Elle nécessite
+                        cependant des solutions techniques adaptées
+                        et une attention particulière à la sécurité
+                        et à la confidentialité des échanges.
+                    </p>
+
+                </div>
+
+                <aside class="chapter-evidence">
+
+                    <div>
+                        <p class="eyebrow">Cadre documentaire</p>
+                        <h3>La liberté de changer.</h3>
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Fiona Scott Morton présente
+                            l'interopérabilité et la portabilité
+                            parmi les alternatives possibles
+                            au démantèlement généralisé.
+                        </p>
+
+                        <p>
+                            Le règlement européen sur les marchés
+                            numériques prévoit également certaines
+                            obligations d'interopérabilité pour
+                            des services désignés, notamment
+                            en matière de messagerie.
+                        </p>
+
+                        <a href="sources.html#source-yale">
+                            NX-004 — Alternatives au démantèlement
+                        </a>
+
+                        <a href="sources.html#source-dma">
+                            Digital Markets Act — Article 7
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CHAPITRE 06 — CONSÉQUENCES
+             ======================================== -->
+
+        <section class="article-chapter section-light"
+                 id="consequences"
+                 aria-labelledby="consequences-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 06 / 07</span>
+                    <span>PROSPECTIVE — USAGES NUMÉRIQUES</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Trois futurs possibles
+                        </p>
+
+                        <h2 id="consequences-title">
+                            Et si tout
+                            <span>changeait ?</span>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        Réguler ou démanteler les grandes
+                        plateformes pourrait transformer
+                        les services que nous utilisons.
+                        Mais les conséquences dépendraient
+                        des mesures effectivement adoptées.
+                    </p>
+
+                </div>
+
+                <div class="future-scenarios">
+
+                    <!-- SCÉNARIO 01 -->
+
+                    <details class="future-scenario scenario-one" open>
+
+                        <summary>
+
+                            <span class="scenario-number">01</span>
+
+                            <span class="scenario-heading">
+
+                                Régulation renforcée
+
+                                <small>
+                                    MODIFIER LES PRATIQUES
+                                </small>
+
+                            </span>
+
+                            <span class="scenario-plus"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="scenario-content">
+
+                            <p class="scenario-description">
+                                Les entreprises conservent
+                                leur structure, mais certaines
+                                pratiques sont davantage encadrées.
+                            </p>
+
+                            <div class="scenario-impact">
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        BÉNÉFICES POSSIBLES
+                                    </p>
+
+                                    <h3>Continuité des services</h3>
+
+                                    <p>
+                                        Les utilisateurs pourraient
+                                        conserver leurs outils
+                                        habituels tout en bénéficiant
+                                        de nouvelles protections.
+                                    </p>
+
+                                </article>
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        LIMITES POSSIBLES
+                                    </p>
+
+                                    <h3>Une dépendance persistante</h3>
+
+                                    <p>
+                                        Les obstacles au changement
+                                        pourraient subsister si les
+                                        obligations ne corrigent pas
+                                        suffisamment les pratiques
+                                        anticoncurrentielles.
+                                    </p>
+
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- SCÉNARIO 02 -->
+
+                    <details class="future-scenario scenario-two">
+
+                        <summary>
+
+                            <span class="scenario-number">02</span>
+
+                            <span class="scenario-heading">
+
+                                Séparation ciblée
+
+                                <small>
+                                    SUPPRIMER UN CONFLIT D'INTÉRÊTS
+                                </small>
+
+                            </span>
+
+                            <span class="scenario-plus"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="scenario-content">
+
+                            <p class="scenario-description">
+                                Certaines activités sont séparées
+                                afin de limiter les conflits
+                                d'intérêts liés à leur intégration.
+                            </p>
+
+                            <div class="scenario-impact">
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        BÉNÉFICES POSSIBLES
+                                    </p>
+
+                                    <h3>Un choix plus indépendant</h3>
+
+                                    <p>
+                                        La séparation entre
+                                        recommandation et commerce
+                                        pourrait réduire certaines
+                                        incitations à favoriser
+                                        les services du même groupe.
+                                    </p>
+
+                                </article>
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        LIMITES POSSIBLES
+                                    </p>
+
+                                    <h3>Une transition complexe</h3>
+
+                                    <p>
+                                        Les entreprises devraient
+                                        réorganiser leurs systèmes,
+                                        leurs contrats et certaines
+                                        fonctionnalités partagées.
+                                    </p>
+
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+
+                    <!-- SCÉNARIO 03 -->
+
+                    <details class="future-scenario scenario-three">
+
+                        <summary>
+
+                            <span class="scenario-number">03</span>
+
+                            <span class="scenario-heading">
+
+                                Séparation plus large
+
+                                <small>
+                                    TRANSFORMER LA STRUCTURE DU GROUPE
+                                </small>
+
+                            </span>
+
+                            <span class="scenario-plus"
+                                  aria-hidden="true">+</span>
+
+                        </summary>
+
+                        <div class="scenario-content">
+
+                            <p class="scenario-description">
+                                Plusieurs branches deviennent
+                                des entreprises indépendantes
+                                disposant de leurs propres stratégies.
+                            </p>
+
+                            <div class="scenario-impact">
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        BÉNÉFICES POSSIBLES
+                                    </p>
+
+                                    <h3>Des acteurs indépendants</h3>
+
+                                    <p>
+                                        De nouvelles stratégies
+                                        et formes de concurrence
+                                        pourraient apparaître
+                                        entre les entités séparées.
+                                    </p>
+
+                                </article>
+
+                                <article>
+
+                                    <p class="impact-label">
+                                        LIMITES POSSIBLES
+                                    </p>
+
+                                    <h3>Une expérience fragmentée</h3>
+
+                                    <p>
+                                        Certaines intégrations
+                                        pourraient devenir moins
+                                        pratiques si les nouveaux
+                                        services ne restent pas
+                                        compatibles.
+                                    </p>
+
+                                </article>
+
+                            </div>
+
+                        </div>
+
+                    </details>
+
+                </div>
+
+                <p class="scenario-disclaimer">
+                    Ces scénarios sont des hypothèses qualitatives.
+                    Ils ne constituent ni des prévisions économiques
+                    ni des résultats d'expériences réelles.
+                </p>
+
+                <div class="user-priorities">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Au-delà de la taille des entreprises
+                        </p>
+
+                        <h3>Que faut-il préserver ?</h3>
+
+                        <p>
+                            L'intérêt des utilisateurs ne se
+                            résume pas au nombre d'entreprises
+                            présentes sur un marché.
+                        </p>
+
+                    </div>
+
+                    <div class="priority-list">
+
+                        <article>
+                            <span>01</span>
+                            <h4>La liberté de choix</h4>
+                        </article>
+
+                        <article>
+                            <span>02</span>
+                            <h4>La qualité des services</h4>
+                        </article>
+
+                        <article>
+                            <span>03</span>
+                            <h4>La confidentialité</h4>
+                        </article>
+
+                        <article>
+                            <span>04</span>
+                            <h4>La sécurité numérique</h4>
+                        </article>
+
+                        <article>
+                            <span>05</span>
+                            <h4>L'accessibilité</h4>
+                        </article>
+
+                    </div>
+
+                </div>
+
+                <aside class="chapter-evidence">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Analyse prospective
+                        </p>
+
+                        <h3>Des effets incertains.</h3>
+
+                    </div>
+
+                    <div>
+
+                        <p>
+                            Les propositions de séparation ciblée
+                            cherchent notamment à préserver
+                            les avantages des effets de réseau.
+                            Les arguments opposés au démantèlement
+                            insistent sur les risques de perdre
+                            certaines intégrations utiles.
+                        </p>
+
+                        <a href="sources.html#source-smart-cuts">
+                            NX-002 — Séparations ciblées
+                        </a>
+
+                        <a href="sources.html#source-yale">
+                            NX-004 — Risques et alternatives
+                        </a>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+
+        <!-- ========================================
+             CHAPITRE 07 — SYNTHÈSE SOCIÉTALE
+             ======================================== -->
+
+        <section class="article-chapter section-dark"
+                 id="synthese"
+                 aria-labelledby="society-verdict-title">
+
+            <div class="container">
+
+                <div class="chapter-marker">
+                    <span>CHAPITRE 07 / 07</span>
+                    <span>SYNTHÈSE SOCIÉTALE ET TECHNOLOGIQUE</span>
+                </div>
+
+                <div class="chapter-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Conclusion de l'investigation
+                        </p>
+
+                        <h2 id="society-verdict-title">
+                            Reprendre
+                            <span>le choix.</span>
+                        </h2>
+
+                    </div>
+
+                    <p>
+                        La question du pouvoir numérique
+                        concerne aussi notre autonomie.
+                        Pouvoir choisir, comprendre et changer
+                        de service constitue un enjeu central
+                        de cette controverse.
+                    </p>
+
+                </div>
+
+                <div class="society-final-statement">
+
+                    <p class="eyebrow">
+                        NEXUS / QUESTION OUVERTE
+                    </p>
+
+                    <h3>
+                        Être connecté ne devrait pas signifier
+                        être privé d'alternatives.
+                    </h3>
+
+                </div>
+
+                <div class="society-verdict">
+
+                    <div class="society-verdict-number">
+                        03<span>.</span>
+                    </div>
+
+                    <div class="society-verdict-content">
+
+                        <p class="eyebrow">
+                            Position de synthèse — NEXUS
+                        </p>
+
+                        <h3>
+                            Le véritable enjeu est aussi
+                            la liberté des utilisateurs.
+                        </h3>
+
+                        <p>
+                            Une séparation ciblée peut contribuer
+                            à réduire certains conflits d'intérêts.
+                            Mais elle ne garantit pas automatiquement
+                            une meilleure protection des données,
+                            des services plus accessibles ou
+                            une plus grande liberté de choix.
+                        </p>
+
+                        <p>
+                            L'interopérabilité, la portabilité,
+                            la transparence et la protection
+                            des données constituent également
+                            des dimensions essentielles
+                            de la réflexion.
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="investigation-recap">
+
+                    <article>
+
+                        <span>01 / ÉCONOMIE</span>
+
+                        <h3>Le pouvoir de marché.</h3>
+
+                        <p>
+                            Comprendre la concentration,
+                            les effets de réseau et
+                            les conflits d'intérêts.
+                        </p>
+
+                        <a href="economie.html">
+                            Revoir l'investigation ↗
+                        </a>
+
+                    </article>
+
+                    <article>
+
+                        <span>02 / POLITIQUE ET DROIT</span>
+
+                        <h3>Le pouvoir des règles.</h3>
+
+                        <p>
+                            Examiner les institutions,
+                            les décisions judiciaires
+                            et les outils de régulation.
+                        </p>
+
+                        <a href="politique.html">
+                            Revoir l'investigation ↗
+                        </a>
+
+                    </article>
+
+                    <article class="recap-current">
+
+                        <span>03 / SOCIÉTÉ ET TECHNOLOGIE</span>
+
+                        <h3>Le pouvoir de choisir.</h3>
+
+                        <p>
+                            Interroger les usages,
+                            les données et la liberté
+                            des utilisateurs.
+                        </p>
+
+                        <a href="#quotidien">
+                            Revoir cette investigation ↑
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <details class="society-limitations">
+
+                    <summary>
+                        Limites de cette investigation
+                    </summary>
+
+                    <p>
+                        Le corpus documentaire initial porte
+                        principalement sur les dimensions
+                        économiques et juridiques.
+                        Cette investigation propose donc
+                        des illustrations pédagogiques
+                        et des pistes de réflexion complémentaires.
+                    </p>
+
+                    <p>
+                        Les simulations présentées ne permettent
+                        pas de mesurer les effets réels
+                        du démantèlement sur les comportements
+                        des utilisateurs.
+                    </p>
+
+                    <a href="sources.html">
+                        Consulter les sources et la méthodologie ↗
+                    </a>
+
+                </details>
+
+                <div class="society-next">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Prochaine étape — Chronologie
+                        </p>
+
+                        <h3>
+                            Comment en sommes-nous arrivés là ?
+                        </h3>
+
+                        <p>
+                            Des précédents historiques aux grandes
+                            affaires antitrust, retraçons l'évolution
+                            de la controverse.
+                        </p>
+
+                    </div>
+
+                    <a class="btn btn-primary"
+                       href="chronologie.html">
+
+                        Explorer la chronologie
+
+                        <span aria-hidden="true">→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+<footer class="site-footer" id="pied-de-page">
+    <div class="container">
+
+        <div class="footer-topline">
+            <span>NEXUS / DOSSIER 001</span>
+            <a href="#haut-de-page">Retour en haut ↑</a>
+        </div>
+
+        <div class="footer-identity">
+            <div class="footer-wordmark">NEXUS<span>.</span></div>
+            <p class="footer-tagline">
+                    <span>Comprendre le pouvoir.</span>
+                    <span>Questionner le numérique.</span>
+                </p>
+        </div>
+
+        <div class="footer-main">
+
+            <section class="footer-about">
+                <h2>À propos</h2>
+                <p>NEXUS explore les enjeux économiques,
+                politiques, juridiques et sociaux liés
+                à la domination des géants du numérique.</p>
+            </section>
+
+            <section>
+                <h2>Explorer</h2>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="economie.html">Économie</a></li>
+                    <li><a href="politique.html">Politique et droit</a></li>
+                    <li><a href="societe.html">Société et technologie</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Le dossier</h2>
+                <ul>
+                    <li><a href="chronologie.html">Chronologie</a></li>
+                    <li><a href="sources.html">Sources</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </section>
+
+            <section>
+                <h2>Documentation</h2>
+                <ul>
+                    <li><a href="sources.html">Bibliographie</a></li>
+                    <li><a href="sources.html#credits">Crédits photographiques</a></li>
+                </ul>
+                <p>Projet personnel — BUT Informatique</p>
+            </section>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <div class="footer-signature">
+                <img src="images/branding/signature.svg"
+                     alt="" width="48" height="48">
+                <div>
+                    <span>Conception et développement</span>
+                    <strong>Moise Mugisha</strong>
+                </div>
+            </div>
+
+            <p>© 2026 NEXUS</p>
+
+            <div class="footer-version">
+                <span>NEXUS / V1.0</span>
+                <span>HTML5 · CSS3</span>
+            </div>
+
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

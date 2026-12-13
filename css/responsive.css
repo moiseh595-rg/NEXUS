@@ -1,0 +1,1350 @@
+/* ==================================================
+   NEXUS — RESPONSIVE DESIGN
+   ================================================== */
+
+
+/* ==================================================
+   01 — Navigation
+   ================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .navigation {
+        min-height: 72px;
+    }
+
+    .menu-toggle {
+        display: block;
+        position: absolute;
+
+        width: 1px;
+        height: 1px;
+
+        opacity: 0;
+    }
+
+    .burger {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+
+        padding: 0.75rem;
+
+        cursor: pointer;
+    }
+
+    .burger-text {
+        font-family: var(--font-mono);
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+    }
+
+    .burger-lines {
+        position: relative;
+
+        width: 26px;
+        height: 16px;
+    }
+
+    .burger-lines::before,
+    .burger-lines::after {
+        content: "";
+
+        position: absolute;
+        left: 0;
+
+        width: 100%;
+        height: 2px;
+
+        background-color: var(--amber);
+
+        transition: transform var(--transition-normal);
+    }
+
+    .burger-lines::before {
+        top: 3px;
+    }
+
+    .burger-lines::after {
+        bottom: 3px;
+    }
+
+    .menu-toggle:checked+.burger .burger-lines::before {
+        transform: translateY(4px) rotate(45deg);
+    }
+
+    .menu-toggle:checked+.burger .burger-lines::after {
+        transform: translateY(-4px) rotate(-45deg);
+    }
+
+    .menu-toggle:focus-visible+.burger {
+        outline: 2px solid var(--amber);
+        outline-offset: 5px;
+    }
+
+    .nav-links {
+        display: none;
+
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+
+        max-height: calc(100dvh - 72px);
+        overflow-y: auto;
+
+        padding: 1.5rem var(--page-padding);
+
+        background-color: var(--obsidian);
+        border-bottom: 1px solid var(--border);
+    }
+
+    .menu-toggle:checked~.nav-links {
+        display: flex;
+    }
+
+    .nav-links>li {
+        padding-block: 0.75rem;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .nav-link {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    .dropdown-menu {
+        position: static;
+
+        min-width: 0;
+        margin-top: 1rem;
+
+        box-shadow: none;
+    }
+
+    .nav-contact {
+        justify-content: space-between;
+        width: 100%;
+    }
+}
+
+
+/* ==================================================
+   02 — Introduction
+   ================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .hero {
+        min-height: calc(100svh - 72px);
+    }
+
+    .hero-inner {
+        gap: 3rem;
+    }
+
+    .hero-overlay {
+        background:
+            linear-gradient(90deg,
+                rgba(16, 17, 18, 0.88),
+                rgba(16, 17, 18, 0.45)),
+            linear-gradient(0deg,
+                var(--obsidian),
+                transparent 70%);
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .hero-inner {
+        padding-block: 1.5rem;
+        gap: 2rem;
+    }
+
+    .hero-category {
+        display: none;
+    }
+
+    .hero-content {
+        padding-block: 1rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 20vw, 7rem);
+    }
+
+    .hero-kicker {
+        font-size: 0.65rem;
+        letter-spacing: 0.12em;
+    }
+
+    .hero-line {
+        margin-block: 1.5rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .hero-bottom {
+        gap: 1rem;
+    }
+
+    .hero-index-label {
+        display: none;
+    }
+
+    .hero-index-number {
+        font-size: 2rem;
+    }
+
+    .scroll-indicator {
+        font-size: 0.6rem;
+    }
+
+    .hero-image {
+        background-position: 65% center;
+    }
+}
+
+
+/* ==================================================
+   03 — Les cinq géants
+   Très grands écrans
+   ================================================== */
+
+@media screen and (min-width: 1920px) {
+
+    .giant-panel>summary {
+        min-height: 650px;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 400px;
+    }
+
+    .giant-panel[open]>summary::before {
+        width: min(115%, 750px);
+    }
+}
+
+
+/* ==================================================
+   Grands écrans
+   ================================================== */
+
+@media screen and (min-width: 1441px) and (max-width: 1919px) {
+
+    .giant-panel>summary {
+        min-height: clamp(500px, 65vh, 620px);
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 360px;
+    }
+}
+
+
+/* ==================================================
+   Ordinateurs portables
+   ================================================== */
+
+@media screen and (min-width: 1201px) and (max-width: 1440px) {
+
+    .giant-panel>summary {
+        min-height: 500px;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 330px;
+    }
+
+    .giant-name {
+        font-size: clamp(1rem, 1.7vw, 1.5rem);
+    }
+}
+
+
+/* ==================================================
+   Petits ordinateurs et grandes tablettes
+   ================================================== */
+
+@media screen and (max-width: 1200px) {
+
+    .giants-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.5rem;
+
+        margin-bottom: 3rem;
+    }
+
+    .giants-introduction {
+        max-width: 650px;
+    }
+
+    .giants-panels {
+        flex-direction: column;
+        gap: 12px;
+        min-height: 0;
+    }
+
+    .giant-panel,
+    .giant-panel[open] {
+        flex: none;
+        width: 100%;
+    }
+
+    .giant-panel>summary {
+        min-height: 280px;
+        padding: 1.5rem;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 360px;
+    }
+
+    /* Composition photographique horizontale */
+
+    .giant-panel>summary::before {
+        width: min(var(--tablet-photo-width, 75%), 700px);
+
+        left: 70%;
+        top: 45%;
+    }
+
+    .giant-panel[open]>summary::before {
+        width: min(90%, 800px);
+
+        left: 65%;
+        top: 42%;
+    }
+
+    /* Positionnement individuel */
+
+    .google {
+        --tablet-photo-width: 75%;
+    }
+
+    .apple {
+        --tablet-photo-width: 45%;
+    }
+
+    .meta {
+        --tablet-photo-width: 75%;
+    }
+
+    .amazon {
+        --tablet-photo-width: 80%;
+    }
+
+    .microsoft {
+        --tablet-photo-width: 70%;
+    }
+
+    .giant-panel::before,
+    .giant-panel[open]::before {
+        background-position:
+            var(--panel-position-mobile, center);
+    }
+
+    /* Lisibilité du texte */
+
+    .giant-panel>summary::after {
+        background:
+            linear-gradient(90deg,
+                rgba(16, 17, 18, 0.95),
+                rgba(16, 17, 18, 0.25) 55%,
+                transparent),
+            linear-gradient(to top,
+                var(--obsidian),
+                transparent 45%);
+    }
+
+    .giant-name {
+        font-size: 2rem;
+    }
+
+    .giant-panel[open] .giant-name {
+        font-size: 3rem;
+    }
+
+    .giant-identity {
+        margin-bottom: 0;
+        padding-right: 3rem;
+    }
+
+    .giant-icon {
+        right: 1.5rem;
+    }
+
+    .giant-content {
+        max-width: 800px;
+    }
+}
+
+
+/* ==================================================
+   Tablettes
+   ================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .giants {
+        padding-block: var(--space-xl);
+    }
+
+    .giant-panel>summary {
+        min-height: 260px;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 340px;
+    }
+
+    .giant-content {
+        max-width: 650px;
+    }
+}
+
+
+/* ==================================================
+   Smartphones
+   ================================================== */
+
+@media screen and (max-width: 600px) {
+
+    .giants {
+        padding-block: var(--space-lg);
+    }
+
+    .giants-heading {
+        margin-bottom: 2rem;
+    }
+
+    .giants-panels {
+        gap: 10px;
+    }
+
+    .giant-panel>summary {
+        min-height: 260px;
+        padding: 1.25rem;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 320px;
+    }
+
+    /* Composition photographique verticale */
+
+    .giant-panel>summary::before {
+        width: var(--mobile-photo-width, 100%);
+
+        left: 50%;
+        top: 38%;
+    }
+
+    .giant-panel[open]>summary::before {
+        width: var(--mobile-photo-width-open, 110%);
+
+        left: 50%;
+        top: 40%;
+    }
+
+    /* Adaptation individuelle des photographies */
+
+    .google {
+        --mobile-photo-width: 110%;
+        --mobile-photo-width-open: 115%;
+    }
+
+    .apple {
+        --mobile-photo-width: 75%;
+        --mobile-photo-width-open: 85%;
+    }
+
+    .meta {
+        --mobile-photo-width: 110%;
+        --mobile-photo-width-open: 115%;
+    }
+
+    .amazon {
+        --mobile-photo-width: 115%;
+        --mobile-photo-width-open: 120%;
+    }
+
+    .microsoft {
+        --mobile-photo-width: 110%;
+        --mobile-photo-width-open: 115%;
+    }
+
+    /* Dégradé vertical */
+
+    .giant-panel>summary::after {
+        background:
+            linear-gradient(to bottom,
+                rgba(16, 17, 18, 0.25),
+                transparent 20%,
+                transparent 45%,
+                rgba(16, 17, 18, 0.85) 80%,
+                var(--obsidian));
+    }
+
+    .giant-name {
+        font-size: 1.8rem;
+    }
+
+    .giant-panel[open] .giant-name {
+        font-size: 2.5rem;
+    }
+
+    .giant-icon {
+        right: 1.25rem;
+        bottom: 1.25rem;
+    }
+
+    .giant-identity {
+        padding-right: 45px;
+    }
+
+    .giant-content {
+        padding: 0 1.25rem 1.5rem;
+    }
+
+    .giants-footer {
+        flex-direction: column;
+    }
+}
+
+
+/* ==================================================
+   Très petits smartphones
+   ================================================== */
+
+@media screen and (max-width: 360px) {
+
+    .giant-panel>summary {
+        min-height: 230px;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 290px;
+    }
+
+    .giant-name {
+        font-size: 1.6rem;
+    }
+
+    .giant-panel[open] .giant-name {
+        font-size: 2rem;
+    }
+
+    .hero-actions .btn {
+        padding-inline: 1rem;
+        font-size: 0.75rem;
+    }
+
+    .hero-bottom {
+        flex-wrap: wrap;
+    }
+}
+
+
+/* ==================================================
+   Orientation paysage — Faible hauteur
+   ================================================== */
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+
+    .hero-inner {
+        gap: 1.5rem;
+    }
+
+    .hero-content {
+        padding-block: 1rem;
+    }
+
+    .hero-title {
+        font-size: clamp(3rem, 12vw, 7rem);
+    }
+
+    .hero-line {
+        margin-block: 1rem;
+    }
+
+    .hero-actions {
+        margin-top: 1rem;
+    }
+
+    .giant-panel>summary {
+        min-height: 240px;
+    }
+
+    .giant-panel[open]>summary {
+        min-height: 300px;
+    }
+}
+
+
+/* ==================================================
+   Accessibilité — Appareils tactiles
+   ================================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .giant-panel:not([open]):hover>summary::before {
+        filter:
+            grayscale(100%) brightness(var(--panel-brightness, 0.85));
+    }
+
+    .giant-panel:not([open]):hover::before {
+        filter: grayscale(100%) brightness(0.35) blur(8px);
+    }
+
+    .giant-panel[open]>summary::before {
+        filter:
+            grayscale(0%) brightness(var(--panel-brightness-open, 1));
+    }
+
+    .giant-icon {
+        width: 44px;
+        height: 44px;
+    }
+}
+
+
+/* ==================================================
+   Accessibilité — Réduction des animations
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero,
+    .hero *,
+    .hero *::before,
+    .hero *::after,
+    .giant-panel,
+    .giant-panel *,
+    .giant-panel::before,
+    .giant-panel::after,
+    .giant-panel *::before,
+    .giant-panel *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* Transition photographique sur tablette */
+
+@media screen and (min-width: 601px) and (max-width: 1200px) {
+
+    .giant-panel>summary::before {
+        mask-image: linear-gradient(to right,
+                transparent 0%,
+                black 25%,
+                black 100%);
+    }
+
+}
+/* ==================================================
+   NEXUS — Réseau numérique responsive
+   ================================================== */
+
+
+/* Petits ordinateurs */
+
+@media screen and (max-width: 1200px) {
+
+    .network-map {
+        gap: 1.5rem;
+        padding: 2rem;
+    }
+
+    .network-node::after {
+        width: 1.5rem;
+    }
+
+    .network-node>summary {
+        padding: 1rem;
+    }
+
+    .node-content {
+        padding: 0 1rem 1rem;
+    }
+
+}
+
+
+/* Tablettes */
+
+@media screen and (max-width: 900px) {
+
+    .power-network {
+        padding-block: var(--space-xl);
+    }
+
+    .network-map {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        grid-template-areas:
+            "core core"
+            "information data"
+            "advertising communication"
+            "infrastructure commerce";
+
+        gap: 1rem;
+        min-height: 0;
+    }
+
+    .network-core {
+        max-width: 280px;
+        margin-block: 1rem 3rem;
+    }
+
+    .network-node::after {
+        display: none;
+    }
+
+    .node-title {
+        font-size: 1.2rem;
+    }
+
+}
+
+
+/* Smartphones */
+
+@media screen and (max-width: 600px) {
+
+    .power-network {
+        padding-block: var(--space-lg);
+    }
+
+    .network-heading {
+        margin-bottom: 2rem;
+    }
+
+    .network-map {
+        grid-template-columns: minmax(0, 1fr);
+
+        grid-template-areas:
+            "core"
+            "information"
+            "data"
+            "advertising"
+            "communication"
+            "infrastructure"
+            "commerce";
+
+        padding: 1rem;
+
+        background-size: 25px 25px;
+    }
+
+    .network-core {
+        width: 85%;
+        max-width: 240px;
+
+        margin-block: 1.5rem 2rem;
+    }
+
+    .core-title {
+        font-size: 1.5rem;
+    }
+
+    .core-label,
+    .core-status {
+        font-size: 0.55rem;
+    }
+
+    .network-node>summary {
+        padding: 1.25rem;
+    }
+
+    .node-content {
+        padding: 0 1.25rem 1.25rem;
+    }
+
+    .network-footer {
+        flex-direction: column;
+    }
+
+}
+
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .power-network *,
+    .power-network *::before,
+    .power-network *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* ==================================================
+   NEXUS — La confrontation responsive
+   ================================================== */
+
+/* Ordinateurs portables */
+
+@media screen and (max-width: 1200px) {
+
+    .confrontation-intro {
+        padding-block: var(--space-xl);
+    }
+
+    .confrontation-heading {
+        gap: 3rem;
+    }
+
+    .debate-side {
+        min-height: 750px;
+    }
+
+    .debate-content {
+        padding: 3rem;
+    }
+
+}
+
+
+/* Tablettes */
+
+@media screen and (max-width: 900px) {
+
+    .confrontation-heading {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 2rem;
+    }
+
+    .confrontation-description {
+        max-width: 650px;
+    }
+
+    .confrontation-arena {
+        flex-direction: column;
+    }
+
+    .debate-side {
+        flex: none;
+
+        width: 100%;
+        min-height: 700px;
+    }
+
+    .debate-content {
+        padding: 3rem;
+        gap: 4rem;
+    }
+
+    .debate-main h3 {
+        font-size: clamp(3rem, 8vw, 5rem);
+    }
+
+    .debate-divider {
+        position: relative;
+
+        top: auto;
+        bottom: auto;
+        left: auto;
+
+        width: 100%;
+        height: 1px;
+    }
+
+    .debate-divider span {
+        width: 52px;
+        height: 52px;
+    }
+
+}
+
+
+/* Smartphones */
+
+@media screen and (max-width: 600px) {
+
+    .confrontation-intro {
+        padding-block: var(--space-lg);
+    }
+
+    .confrontation-heading h2 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+    }
+
+    .confrontation-intro .eyebrow {
+        margin-bottom: 1.5rem;
+    }
+
+    .confrontation-question {
+        font-size: 1.4rem;
+    }
+
+    .debate-side {
+        min-height: 650px;
+    }
+
+    .debate-content {
+        padding: 2rem 1.5rem;
+        gap: 3rem;
+    }
+
+    .debate-label {
+        font-size: 0.6rem;
+    }
+
+    .debate-main h3 {
+        font-size: clamp(2.5rem, 10vw, 4rem);
+    }
+
+    .debate-kicker {
+        font-size: 0.65rem;
+    }
+
+    .debate-description {
+        font-size: 0.95rem;
+    }
+
+    .debate-argument>summary {
+        font-size: 0.95rem;
+    }
+
+    .debate-divider span {
+        width: 44px;
+        height: 44px;
+
+        font-size: 0.8rem;
+    }
+
+    .confrontation-outro {
+        padding-block: var(--space-lg);
+    }
+
+    .confrontation-outro p {
+        font-size: 1.5rem;
+    }
+
+}
+
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .confrontation *,
+    .confrontation *::before,
+    .confrontation *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* ==================================================
+   NEXUS — Chronologie responsive
+   ================================================== */
+
+
+/* Petits ordinateurs et tablettes */
+
+@media screen and (max-width: 1100px) {
+
+    .timeline-heading {
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 1.5rem;
+    }
+
+    .timeline-introduction {
+        max-width: 650px;
+    }
+
+    .timeline-event {
+        flex-basis: clamp(300px, 45vw, 400px);
+    }
+
+}
+
+
+/* Tablettes */
+
+@media screen and (max-width: 900px) {
+
+    .timeline-preview {
+        padding-block: var(--space-xl);
+    }
+
+    .timeline-footer {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+}
+
+
+/* Smartphones — Chronologie verticale */
+
+@media screen and (max-width: 600px) {
+
+    .timeline-preview {
+        padding-block: var(--space-lg);
+    }
+
+    .timeline-heading {
+        margin-bottom: 2rem;
+    }
+
+    .timeline-toolbar {
+        margin-bottom: 2rem;
+    }
+
+    .timeline-scroll-hint {
+        display: none;
+    }
+
+    .timeline-track {
+        position: relative;
+
+        flex-direction: column;
+
+        gap: 3rem;
+
+        padding-left: 1.5rem;
+        padding-bottom: 0;
+
+        overflow: visible;
+
+        scroll-snap-type: none;
+    }
+
+    .timeline-track::before {
+        content: "";
+
+        position: absolute;
+
+        top: 0;
+        bottom: 0;
+        left: 5px;
+
+        width: 1px;
+
+        background-color: rgba(196, 182, 156, 0.4);
+    }
+
+    .timeline-event {
+        flex: none;
+
+        width: 100%;
+    }
+
+    .timeline-date {
+        padding-bottom: 0;
+        margin-bottom: 1.5rem;
+    }
+
+    .timeline-date time {
+        font-size: clamp(3rem, 12vw, 4.5rem);
+    }
+
+    .timeline-date::after {
+        display: none;
+    }
+
+    .timeline-dot {
+        top: 1.2rem;
+        bottom: auto;
+        left: -1.5rem;
+
+        background-color: var(--amber);
+    }
+
+    .timeline-photo {
+        aspect-ratio: 16 / 10;
+    }
+
+    .timeline-event-content {
+        padding: 1.25rem;
+    }
+
+    .timeline-footer {
+        margin-top: 2rem;
+    }
+
+    .timeline-footer .btn {
+        width: 100%;
+    }
+
+}
+
+
+/* Appareils tactiles */
+
+@media (hover: none) {
+
+    .timeline-photo::before {
+        filter: grayscale(0%) brightness(0.9);
+    }
+
+}
+
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .timeline-track {
+        scroll-behavior: auto;
+    }
+
+    .timeline-event *,
+    .timeline-event *::before,
+    .timeline-event *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+}
+/* ==================================================
+   NEXUS — Chronologie photographique responsive
+   ================================================== */
+
+/* Tablettes */
+
+@media screen and (max-width: 1200px) {
+
+    .timeline-event .timeline-photo {
+        background-position:
+            var(--timeline-position-mobile, center);
+    }
+
+}
+
+
+/* Smartphones */
+
+@media screen and (max-width: 600px) {
+
+    .timeline-event .timeline-photo {
+        background-position:
+            var(--timeline-position-mobile, center);
+
+        background-size: cover;
+    }
+
+    /* Préserver l'interface historique de Google */
+
+    .event-1998 .timeline-photo {
+        background-size: contain;
+        background-color: #e8e8e8;
+    }
+
+    /* Préserver les quatre dirigeants du Congrès */
+
+    .event-2020 .timeline-photo {
+        background-size: contain;
+        background-color: var(--obsidian);
+    }
+
+}
+
+
+/* Appareils tactiles */
+
+@media (hover: none) {
+
+    .timeline-event .timeline-photo {
+        filter:
+            grayscale(20%) brightness(var(--timeline-brightness, 1));
+    }
+
+}
+
+
+/* Accessibilité */
+@media (prefers-reduced-motion: reduce) {
+
+    .timeline-event .timeline-photo {
+        transition: none;
+    }
+
+}
+/* ==================================================
+   NEXUS — SCÈNE 06 : RESPONSIVE
+   ================================================== */
+
+
+/* Petits ordinateurs */
+
+@media screen and (max-width: 1200px) {
+
+    .archives {
+        padding-block: var(--space-xl);
+    }
+
+    .archives-heading {
+        gap: 2rem;
+    }
+
+    .archives-interface {
+        grid-template-columns: minmax(210px, 0.7fr) minmax(0, 2fr);
+    }
+
+    .archive-summary {
+        grid-template-columns: 65px minmax(0, 1fr) 40px;
+        gap: 1rem;
+    }
+
+    .archive-expand {
+        width: 40px;
+        height: 40px;
+    }
+
+    .archive-document-content {
+        padding-left: calc(2rem + 81px);
+    }
+
+}
+
+
+/* Tablettes */
+
+@media screen and (max-width: 900px) {
+
+    .archives-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .archives-introduction {
+        flex: auto;
+        max-width: 650px;
+    }
+
+    .archives-interface {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .archives-sidebar {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .archive-status {
+        grid-column: 1 / -1;
+    }
+
+    .archive-index-number {
+        font-size: 7rem;
+    }
+
+}
+
+
+/* Smartphones */
+
+@media screen and (max-width: 600px) {
+
+    .archives {
+        padding-block: var(--space-lg);
+    }
+
+    .archives-topline {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.5rem;
+
+        font-size: 0.65rem;
+    }
+
+    .archives-heading {
+        padding-block: var(--space-lg);
+    }
+
+    .archives-heading h2 {
+        font-size: clamp(2.6rem, 10vw, 4rem);
+    }
+
+    .archives-sidebar {
+        display: flex;
+        align-items: stretch;
+        gap: 2rem;
+    }
+
+    .archive-index-number {
+        font-size: 6rem;
+    }
+
+    .archives-list-header {
+        padding: 1rem;
+
+        font-size: 0.6rem;
+    }
+
+    .archive-summary {
+        grid-template-columns: minmax(0, 1fr) 36px;
+        gap: 1rem;
+
+        padding: 1.5rem 1rem;
+    }
+
+    .archive-reference {
+        grid-column: 1 / -1;
+    }
+
+    .archive-document-title {
+        font-size: 1.25rem;
+    }
+
+    .archive-document-type {
+        font-size: 0.65rem;
+    }
+
+    .archive-expand {
+        width: 36px;
+        height: 36px;
+    }
+
+    .archive-document-content {
+        padding: 0 1rem 1.5rem;
+    }
+
+    .archive-metadata {
+        gap: 1rem;
+    }
+
+    .archives-footer {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 1.5rem;
+    }
+
+    .archives-all-link {
+        width: 100%;
+        gap: 1rem;
+    }
+
+}
+
+
+/* Accessibilité */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .archive-document-content {
+        animation: none;
+    }
+
+}

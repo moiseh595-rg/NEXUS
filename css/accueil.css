@@ -1,0 +1,2095 @@
+/* ==================================================
+   NEXUS — SCÈNE 01 : Introduction
+   ================================================== */
+
+.hero {
+    position: relative;
+    isolation: isolate;
+
+    min-height: calc(100svh - 85px);
+
+    display: flex;
+    overflow: hidden;
+
+    background-color: var(--obsidian);
+}
+
+
+/* ==================================================
+   Composition photographique
+   ================================================== */
+
+.hero-image,
+.hero-overlay,
+.hero-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+}
+
+.hero-image {
+    z-index: -3;
+
+    background-image: url("../images/accueil/hero.webp");
+    background-size: cover;
+    background-position: center;
+
+    filter: brightness(1.1);
+
+    animation: hero-image-reveal 1.8s var(--ease-reveal) both;
+}
+
+.hero-overlay {
+    z-index: -2;
+
+    background:
+        linear-gradient(90deg,
+            rgba(16, 17, 18, 0.96) 0%,
+            rgba(16, 17, 18, 0.75) 40%,
+            rgba(16, 17, 18, 0.15) 100%),
+        linear-gradient(0deg,
+            var(--obsidian) 0%,
+            transparent 40%);
+}
+
+.hero-grid {
+    z-index: -1;
+
+    background-image: linear-gradient(90deg,
+            rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px);
+
+    background-size: 25% 100%;
+}
+
+
+/* ==================================================
+   Structure principale
+   ================================================== */
+
+.hero-inner {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: inherit;
+
+    padding-block: 2rem;
+    gap: 4rem;
+}
+
+.hero-top,
+.hero-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 2rem;
+}
+
+.chapter-label,
+.hero-category {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.chapter-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.75rem;
+
+    color: var(--amber);
+}
+
+.hero-category {
+    color: var(--text-secondary);
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    background-color: var(--amber);
+    border-radius: 50%;
+
+    animation: status-pulse 2.5s ease infinite;
+}
+
+
+/* ==================================================
+   Contenu principal
+   ================================================== */
+
+.hero-content {
+    max-width: 1000px;
+    padding-block: 2rem;
+}
+
+.hero-kicker {
+    margin-bottom: 1.5rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+
+    color: var(--amber);
+
+    animation: fade-up 0.8s 0.2s both;
+}
+
+.title-reveal {
+    overflow: hidden;
+}
+
+.hero-title {
+    font-size: clamp(4rem, 17vw, 15rem);
+    font-weight: 700;
+    line-height: 0.95;
+    letter-spacing: -0.085em;
+
+    animation: title-reveal 1.2s var(--ease-reveal) both;
+}
+
+.hero-title span {
+    color: var(--amber);
+}
+
+.hero-line {
+    width: min(100%, 650px);
+    height: 2px;
+
+    margin-block: 2rem;
+
+    background-color: var(--amber);
+
+    transform-origin: left;
+
+    animation: line-reveal 1s 0.5s var(--ease-reveal) both;
+}
+
+.hero-question {
+    max-width: 800px;
+
+    font-size: clamp(1.8rem, 4vw, 3.8rem);
+    font-weight: 600;
+    letter-spacing: -0.04em;
+
+    animation: fade-up 0.8s 0.5s both;
+}
+
+.hero-question span {
+    display: block;
+    color: var(--amber);
+}
+
+.hero-description {
+    max-width: 560px;
+
+    margin-top: 1.5rem;
+
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    color: var(--text-secondary);
+
+    animation: fade-up 0.8s 0.7s both;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    margin-top: 2rem;
+
+    animation: fade-up 0.8s 0.9s both;
+}
+
+
+/* ==================================================
+   Indicateur de défilement
+   ================================================== */
+
+.scroll-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+
+.scroll-track {
+    position: relative;
+
+    width: 1px;
+    height: 45px;
+
+    overflow: hidden;
+
+    background-color: var(--border);
+}
+
+.scroll-track::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 40%;
+
+    background-color: var(--amber);
+
+    animation: scroll-motion 2s ease-in-out infinite;
+}
+
+
+/* ==================================================
+   Numérotation documentaire
+   ================================================== */
+
+.hero-index {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.hero-index-number {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+
+    color: var(--amber);
+}
+
+.hero-index-label {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   NEXUS — SCÈNE 02 : Les cinq géants
+   ================================================== */
+
+.giants {
+    padding-block: var(--space-xxl);
+    border-top: 1px solid var(--border);
+}
+
+.giants-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.giants-heading .eyebrow {
+    margin-bottom: 1rem;
+}
+
+.giants-introduction {
+    max-width: 430px;
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   Structure de l'accordéon photographique
+   ================================================== */
+
+.giants-panels {
+    display: flex;
+    gap: 6px;
+
+    min-height: 0;
+}
+
+.giant-panel {
+    position: relative;
+    isolation: isolate;
+
+    flex: 1 1 0;
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+
+    background-color: var(--obsidian);
+    border: 1px solid var(--border);
+
+    transition:
+        flex 700ms var(--ease-reveal),
+        border-color var(--transition-normal);
+}
+
+
+/* ==================================================
+   Configuration photographique — Google
+   ================================================== */
+
+.google {
+    --panel-image: url("../images/entreprises/google.webp");
+
+    --photo-ratio: 1200 / 800;
+    --photo-width: 190%;
+
+    --focus-x: 47%;
+    --focus-y: 34%;
+
+    --panel-position: 47% 34%;
+    --panel-position-open: 47% 34%;
+    --panel-position-mobile: 47% 34%;
+
+    --panel-brightness: 1.05;
+    --panel-brightness-open: 1.15;
+}
+
+
+/* ==================================================
+   Configuration photographique — Apple
+   ================================================== */
+
+.apple {
+    --panel-image: url("../images/entreprises/apple.webp");
+
+    --photo-ratio: 1846 / 1979;
+    --photo-width: 170%;
+
+    --focus-x: 47%;
+    --focus-y: 40%;
+
+    --panel-position: 47% 40%;
+    --panel-position-open: 47% 40%;
+    --panel-position-mobile: 47% 40%;
+
+    --panel-brightness: 1;
+    --panel-brightness-open: 1.1;
+}
+
+
+/* ==================================================
+   Configuration photographique — Meta
+   ================================================== */
+
+.meta {
+    --panel-image: url("../images/entreprises/meta.webp");
+
+    --photo-ratio: 1080 / 810;
+    --photo-width: 190%;
+
+    --focus-x: 50%;
+    --focus-y: 47%;
+
+    --panel-position: 50% 47%;
+    --panel-position-open: 50% 47%;
+    --panel-position-mobile: 50% 47%;
+
+    --panel-brightness: 1.05;
+    --panel-brightness-open: 1.15;
+}
+
+
+/* ==================================================
+   Configuration photographique — Amazon
+   ================================================== */
+
+.amazon {
+    --panel-image: url("../images/entreprises/amazon.webp");
+
+    --photo-ratio: 1536 / 1024;
+    --photo-width: 165%;
+
+    --focus-x: 44%;
+    --focus-y: 39%;
+
+    --panel-position: 44% 39%;
+    --panel-position-open: 44% 39%;
+    --panel-position-mobile: 44% 39%;
+
+    --panel-brightness: 1.05;
+    --panel-brightness-open: 1.15;
+}
+
+
+/* ==================================================
+   Configuration photographique — Microsoft
+   ================================================== */
+
+.microsoft {
+    --panel-image: url("../images/entreprises/microsoft.webp");
+
+    --photo-ratio: 1536 / 1024;
+    --photo-width: 230%;
+
+    --focus-x: 72%;
+    --focus-y: 60%;
+
+    --panel-position: 90% 60%;
+    --panel-position-open: 90% 60%;
+    --panel-position-mobile: 90% 60%;
+
+    --panel-brightness: 1.15;
+    --panel-brightness-open: 1.2;
+}
+
+
+/* ==================================================
+   Arrière-plan architectural
+   ================================================== */
+
+.giant-panel::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    pointer-events: none;
+
+    background-image: var(--panel-image);
+    background-size: cover;
+    background-position: var(--panel-position, center);
+
+    filter:
+        grayscale(100%) brightness(0.35) blur(8px);
+
+    transform: scale(1.08);
+
+    transition:
+        filter 700ms ease,
+        transform 900ms var(--ease-reveal),
+        background-position 700ms var(--ease-reveal);
+}
+
+.giant-panel::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: linear-gradient(to top,
+            var(--obsidian),
+            transparent 80%);
+}
+
+
+/* ==================================================
+   Structure de la partie interactive
+   ================================================== */
+
+.giant-panel>summary {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: clamp(440px, 65vh, 580px);
+
+    padding: clamp(0.75rem, 1.5vw, 1.5rem);
+
+    overflow: hidden;
+
+    list-style: none;
+    cursor: pointer;
+
+    transition:
+        min-height var(--transition-normal);
+}
+
+.giant-panel>summary::-webkit-details-marker {
+    display: none;
+}
+
+.giant-panel>summary::marker {
+    content: "";
+}
+
+
+/* ==================================================
+   Photographie principale
+   ================================================== */
+
+.giant-panel>summary::before {
+    content: "";
+
+    position: absolute;
+
+    top: 40%;
+    left: 50%;
+
+    width: var(--photo-width, 100%);
+    aspect-ratio: var(--photo-ratio, 3 / 2);
+
+    background-image: var(--panel-image);
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center;
+
+    transform: translate(calc(0% - var(--focus-x, 50%)),
+            calc(0% - var(--focus-y, 50%)));
+
+    filter:
+        grayscale(100%) brightness(var(--panel-brightness, 1));
+
+    mask-image: linear-gradient(to bottom,
+            transparent,
+            black 12%,
+            black 78%,
+            transparent);
+
+    pointer-events: none;
+    z-index: -2;
+
+    transition:
+        filter 700ms ease,
+        width 700ms var(--ease-reveal),
+        top 700ms var(--ease-reveal),
+        left 700ms var(--ease-reveal);
+}
+
+
+/* ==================================================
+   Protection de la lisibilité du texte
+   ================================================== */
+
+.giant-panel>summary::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(to bottom,
+            rgba(16, 17, 18, 0.35) 0%,
+            transparent 20%,
+            transparent 48%,
+            rgba(16, 17, 18, 0.65) 75%,
+            var(--obsidian) 100%);
+
+    pointer-events: none;
+    z-index: -1;
+}
+
+
+/* ==================================================
+   Interactions photographiques
+   ================================================== */
+
+.giant-panel:hover,
+.giant-panel:focus-within {
+    border-color: var(--amber);
+}
+
+.giant-panel[open] {
+    flex: 3.5 1 0;
+    border-color: var(--amber);
+}
+
+.giant-panel:hover::before,
+.giant-panel:focus-within::before,
+.giant-panel[open]::before {
+    filter:
+        grayscale(30%) brightness(0.45) blur(8px);
+}
+
+.giant-panel:hover>summary::before,
+.giant-panel:focus-within>summary::before,
+.giant-panel[open]>summary::before {
+    filter:
+        grayscale(0%) brightness(var(--panel-brightness-open, 1.1));
+}
+
+.giant-panel[open]::before {
+    background-position: var(--panel-position-open, center);
+}
+
+
+/* ==================================================
+   Panneau développé
+   ================================================== */
+
+.giant-panel[open]>summary {
+    min-height: 330px;
+}
+
+.giant-panel[open]>summary::before {
+    width: min(120%, 650px);
+    top: 42%;
+}
+
+
+/* ==================================================
+   Navigation au clavier
+   ================================================== */
+
+.giant-panel>summary:focus-visible {
+    outline: 2px solid var(--amber);
+    outline-offset: -4px;
+}
+
+
+/* ==================================================
+   Identité de chaque entreprise
+   ================================================== */
+
+.giant-number {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+
+    color: var(--amber);
+}
+
+.giant-identity {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    margin-top: auto;
+    margin-bottom: 3rem;
+}
+
+.giant-name {
+    font-family: var(--font-heading);
+    font-size: clamp(1rem, 1.65vw, 1.8rem);
+    font-weight: 700;
+    letter-spacing: -0.05em;
+
+    overflow-wrap: anywhere;
+}
+
+.giant-domain {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+
+    overflow-wrap: anywhere;
+
+    color: var(--text-secondary);
+}
+
+.giant-panel[open] .giant-name {
+    font-size: clamp(1.8rem, 4vw, 3.5rem);
+}
+
+
+/* ==================================================
+   Indicateur d'ouverture
+   ================================================== */
+
+.giant-icon {
+    position: absolute;
+    bottom: 1.5rem;
+    right: 1rem;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    border: 1px solid var(--amber);
+    border-radius: 50%;
+
+    font-size: 1.2rem;
+    color: var(--amber);
+
+    transition:
+        transform var(--transition-normal),
+        background-color var(--transition-fast),
+        color var(--transition-fast);
+}
+
+.giant-panel:hover .giant-icon {
+    background-color: var(--amber);
+    color: var(--obsidian);
+}
+
+.giant-panel[open] .giant-icon {
+    transform: rotate(45deg);
+}
+
+
+/* ==================================================
+   Contenu révélé
+   ================================================== */
+
+.giant-content {
+    position: relative;
+
+    padding: 0 1.5rem 2rem;
+
+    background-color: var(--obsidian);
+}
+
+.giant-panel[open] .giant-content {
+    animation: fade-up 600ms var(--ease-reveal) both;
+}
+
+.giant-content h3 {
+    margin-bottom: 1rem;
+
+    font-size: clamp(1.2rem, 2vw, 1.8rem);
+}
+
+.giant-content p {
+    margin-bottom: 1.5rem;
+
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.giant-content a {
+    display: inline-block;
+
+    padding-bottom: 0.3rem;
+    border-bottom: 1px solid var(--amber);
+
+    font-size: 0.85rem;
+    color: var(--amber);
+
+    transition: color var(--transition-fast);
+}
+
+.giant-content a:hover {
+    color: var(--white);
+}
+
+
+/* ==================================================
+   Informations documentaires
+   ================================================== */
+
+.giants-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid var(--border);
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+/* ==================================================
+   NEXUS — SCÈNE 03 : Les réseaux du pouvoir
+   ================================================== */
+
+.power-network {
+    position: relative;
+
+    padding-block: var(--space-xxl);
+
+    background-color: #151719;
+
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+
+/* ==================================================
+   Introduction
+   ================================================== */
+
+.network-heading {
+    max-width: 850px;
+    margin-bottom: 4rem;
+}
+
+.network-heading .eyebrow {
+    margin-bottom: 1.5rem;
+}
+
+.network-introduction {
+    max-width: 650px;
+    margin-top: 2rem;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   Cartographie numérique
+   ================================================== */
+
+.network-map {
+    position: relative;
+    isolation: isolate;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) minmax(0, 1.3fr) minmax(0, 1fr);
+
+    grid-template-areas:
+        "information core data"
+        "advertising core communication"
+        "infrastructure core commerce";
+
+    align-items: start;
+
+    gap: 2rem 3rem;
+
+    min-height: 580px;
+    padding: 3rem;
+
+    border: 1px solid var(--border);
+
+    background-image:
+        linear-gradient(rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px),
+        linear-gradient(90deg,
+            rgba(255, 255, 255, 0.035) 1px,
+            transparent 1px);
+
+    background-size: 40px 40px;
+}
+
+
+/* ==================================================
+   Centre du réseau
+   ================================================== */
+
+.network-core {
+    grid-area: core;
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    align-self: center;
+
+    width: 100%;
+    max-width: 350px;
+
+    aspect-ratio: 1;
+
+    margin-inline: auto;
+
+    border: 1px solid rgba(196, 182, 156, 0.25);
+    border-radius: 50%;
+
+    background: radial-gradient(circle,
+            rgba(196, 182, 156, 0.12),
+            transparent 70%);
+}
+
+.core-content {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 1rem;
+
+    padding: 1rem;
+
+    text-align: center;
+}
+
+.core-label,
+.core-status {
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: var(--amber);
+}
+
+.core-title {
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 2.4vw, 2.5rem);
+    font-weight: 700;
+
+    line-height: 1.15;
+}
+
+
+/* ==================================================
+   Orbites
+   ================================================== */
+
+.core-orbit {
+    position: absolute;
+
+    border: 1px solid rgba(196, 182, 156, 0.2);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.orbit-one {
+    inset: 8%;
+}
+
+.orbit-two {
+    inset: 16%;
+
+    border-style: dashed;
+
+    animation: network-rotation 35s linear infinite;
+}
+
+.orbit-three {
+    inset: -5%;
+
+    border-style: dashed;
+
+    animation: network-rotation 50s linear infinite reverse;
+}
+
+.orbit-two::before,
+.orbit-three::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 50%;
+
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background-color: var(--amber);
+
+    box-shadow: 0 0 12px var(--amber);
+}
+
+
+/* ==================================================
+   Positionnement des domaines
+   ================================================== */
+
+.node-information {
+    grid-area: information;
+}
+
+.node-data {
+    grid-area: data;
+}
+
+.node-advertising {
+    grid-area: advertising;
+}
+
+.node-communication {
+    grid-area: communication;
+}
+
+.node-infrastructure {
+    grid-area: infrastructure;
+}
+
+.node-commerce {
+    grid-area: commerce;
+}
+
+
+/* ==================================================
+   Modules interactifs
+   ================================================== */
+
+.network-node {
+    position: relative;
+
+    min-width: 0;
+
+    background-color: var(--carbon);
+    border: 1px solid var(--border);
+
+    transition:
+        border-color var(--transition-normal),
+        background-color var(--transition-normal);
+}
+
+.network-node>summary {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+
+    gap: 0.75rem;
+
+    padding: 1.5rem;
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.network-node>summary::-webkit-details-marker {
+    display: none;
+}
+
+.node-number {
+    flex-basis: 100%;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    color: var(--amber);
+}
+
+.node-title {
+    flex: 1;
+    min-width: 0;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1rem, 1.4vw, 1.3rem);
+    font-weight: 600;
+
+    overflow-wrap: anywhere;
+}
+
+.node-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 28px;
+    height: 28px;
+
+    border: 1px solid var(--amber);
+    border-radius: 50%;
+
+    color: var(--amber);
+
+    transition: transform var(--transition-normal);
+}
+
+
+/* ==================================================
+   Connexions graphiques
+   ================================================== */
+
+.network-node::after {
+    content: "";
+
+    position: absolute;
+    top: 50%;
+
+    width: 3rem;
+    height: 1px;
+
+    background-color: rgba(196, 182, 156, 0.35);
+
+    pointer-events: none;
+
+    transition:
+        background-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+.node-information::after,
+.node-advertising::after,
+.node-infrastructure::after {
+    left: 100%;
+}
+
+.node-data::after,
+.node-communication::after,
+.node-commerce::after {
+    right: 100%;
+}
+
+
+/* ==================================================
+   États interactifs
+   ================================================== */
+
+.network-node:hover,
+.network-node:focus-within,
+.network-node[open] {
+    border-color: var(--amber);
+    background-color: #222426;
+}
+
+.network-node:hover::after,
+.network-node:focus-within::after,
+.network-node[open]::after {
+    background-color: var(--amber);
+    box-shadow: 0 0 10px var(--amber);
+}
+
+.network-node[open] .node-symbol {
+    transform: rotate(45deg);
+}
+
+
+/* ==================================================
+   Informations révélées
+   ================================================== */
+
+.node-content {
+    padding: 0 1.5rem 1.5rem;
+}
+
+.network-node[open] .node-content {
+    animation: fade-up 500ms var(--ease-reveal) both;
+}
+
+.node-content p {
+    margin-bottom: 1rem;
+
+    font-size: 0.85rem;
+
+    color: var(--text-secondary);
+}
+
+.node-content a {
+    display: inline-block;
+
+    padding-bottom: 0.25rem;
+
+    border-bottom: 1px solid var(--amber);
+
+    font-size: 0.8rem;
+
+    color: var(--amber);
+}
+
+
+/* ==================================================
+   Légende documentaire
+   ================================================== */
+
+.network-footer {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    margin-top: 1.5rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+/* ==================================================
+   NEXUS — SCÈNE 04 : La confrontation
+   ================================================== */
+
+.confrontation {
+    position: relative;
+
+    --debate-break-color: #e58b79;
+    --debate-preserve-color: #8eb6d1;
+}
+
+
+/* ==================================================
+   Introduction éditoriale
+   ================================================== */
+
+.confrontation-intro {
+    padding-block: var(--space-xxl);
+}
+
+.confrontation-intro .eyebrow {
+    margin-bottom: 2rem;
+}
+
+.confrontation-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 4rem;
+}
+
+.confrontation-heading h2 {
+    font-size: clamp(3rem, 7vw, 7rem);
+    letter-spacing: -0.065em;
+}
+
+.confrontation-description {
+    max-width: 470px;
+}
+
+.confrontation-question {
+    margin-bottom: 1.5rem;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+.confrontation-description p:last-child {
+    color: #51555a;
+}
+
+
+/* ==================================================
+   Arène de confrontation
+   ================================================== */
+
+.confrontation-arena {
+    position: relative;
+
+    display: flex;
+    align-items: stretch;
+
+    background-color: var(--obsidian);
+}
+
+.debate-side {
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    flex: 1 1 50%;
+
+    min-width: 0;
+    min-height: 800px;
+
+    overflow: hidden;
+}
+
+.debate-break {
+    --debate-color: var(--debate-break-color);
+    --debate-image: url("../images/accueil/demanteler.webp");
+    --debate-position: 50% 35%;
+}
+
+.debate-preserve {
+    --debate-color: var(--debate-preserve-color);
+    --debate-image: url("../images/accueil/preserver.webp");
+    --debate-position: 50% 45%;
+}
+
+
+/* ==================================================
+   Composition photographique
+   ================================================== */
+
+.debate-photo {
+    position: absolute;
+    inset: 0;
+    z-index: -3;
+
+    background-color: var(--carbon);
+    background-image: var(--debate-image);
+    background-size: cover;
+    background-position: var(--debate-position);
+
+    filter: grayscale(100%) brightness(0.65);
+
+    transition:
+        filter 900ms ease,
+        transform 1200ms var(--ease-reveal);
+}
+
+.debate-side:hover .debate-photo,
+.debate-side:focus-within .debate-photo {
+    filter: grayscale(20%) brightness(0.8);
+    transform: scale(1.04);
+}
+
+.debate-side::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background: linear-gradient(to top,
+            rgba(16, 17, 18, 0.99) 0%,
+            rgba(16, 17, 18, 0.92) 30%,
+            rgba(16, 17, 18, 0.55) 65%,
+            rgba(16, 17, 18, 0.25) 100%);
+
+    pointer-events: none;
+}
+
+.debate-side::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(145deg,
+            var(--debate-color),
+            transparent 65%);
+
+    opacity: 0.08;
+
+    pointer-events: none;
+}
+
+
+/* ==================================================
+   Structure interne
+   ================================================== */
+
+.debate-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    width: 100%;
+
+    padding: clamp(2rem, 5vw, 6rem);
+    gap: 5rem;
+}
+
+.debate-label {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    gap: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: var(--debate-color);
+}
+
+.debate-main {
+    margin-top: auto;
+}
+
+.debate-kicker {
+    margin-bottom: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: var(--debate-color);
+}
+
+.debate-main h3 {
+    font-size: clamp(2.5rem, 5.2vw, 6rem);
+    letter-spacing: -0.065em;
+
+    overflow-wrap: anywhere;
+}
+
+.debate-main h3 span {
+    color: var(--debate-color);
+}
+
+.debate-description {
+    max-width: 480px;
+    margin-top: 1.5rem;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   Arguments interactifs
+   ================================================== */
+
+.debate-arguments {
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.debate-argument {
+    border-bottom: 1px solid var(--border);
+
+    transition:
+        background-color var(--transition-normal);
+}
+
+.debate-argument:hover,
+.debate-argument[open] {
+    background-color: rgba(255, 255, 255, 0.035);
+}
+
+.debate-argument>summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+    padding: 1.25rem 0.75rem;
+
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.debate-argument>summary::-webkit-details-marker {
+    display: none;
+}
+
+.debate-argument>summary::after {
+    content: "+";
+
+    flex-shrink: 0;
+
+    font-family: var(--font-mono);
+    font-size: 1.4rem;
+
+    color: var(--debate-color);
+
+    transition: transform var(--transition-normal);
+}
+
+.debate-argument[open]>summary::after {
+    transform: rotate(45deg);
+}
+
+.debate-argument[open]>summary {
+    color: var(--debate-color);
+}
+
+.debate-argument p {
+    padding: 0 0.75rem 1.5rem;
+
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.debate-argument[open] p {
+    animation: fade-up 400ms var(--ease-reveal) both;
+}
+
+
+/* ==================================================
+   Séparation centrale
+   ================================================== */
+
+.debate-divider {
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    z-index: 5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 1px;
+
+    background-color: rgba(255, 255, 255, 0.25);
+
+    pointer-events: none;
+}
+
+.debate-divider span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    width: 64px;
+    height: 64px;
+
+    border: 1px solid var(--amber);
+    border-radius: 50%;
+
+    background-color: var(--obsidian);
+
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    letter-spacing: 0.1em;
+
+    color: var(--amber);
+
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+
+/* ==================================================
+   Liens documentaires
+   ================================================== */
+
+.debate-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+    padding-block: 1rem;
+
+    border-bottom: 1px solid var(--debate-color);
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+
+    color: var(--debate-color);
+}
+
+.debate-link span {
+    font-size: 1.3rem;
+
+    transition: transform var(--transition-normal);
+}
+
+.debate-link:hover span {
+    transform: translate(4px, -4px);
+}
+
+
+/* ==================================================
+   Conclusion éditoriale
+   ================================================== */
+
+.confrontation-outro {
+    padding-block: var(--space-xl);
+}
+
+.confrontation-outro .container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    gap: 2rem;
+}
+
+.confrontation-outro p {
+    max-width: 950px;
+
+    font-family: var(--font-heading);
+    font-size: clamp(1.5rem, 3vw, 2.8rem);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: -0.035em;
+}
+
+.confrontation-more {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 2rem;
+    padding-bottom: 0.75rem;
+
+    border-bottom: 1px solid #756957;
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+
+    color: #756957;
+}
+
+.confrontation-more span {
+    transition: transform var(--transition-normal);
+}
+
+.confrontation-more:hover span {
+    transform: translateX(5px);
+}
+.confrontation-title-line {
+    display: block;
+}
+/* ==================================================
+   NEXUS — SCÈNE 05 : La chronologie du pouvoir
+   ================================================== */
+
+.timeline-preview {
+    position: relative;
+
+    padding-block: var(--space-xxl);
+
+    border-top: 1px solid var(--border);
+
+    background-color: var(--obsidian);
+}
+
+
+/* ==================================================
+   Introduction documentaire
+   ================================================== */
+
+.timeline-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.timeline-heading .eyebrow {
+    margin-bottom: 1.5rem;
+}
+
+.timeline-title-line {
+    display: block;
+}
+
+.timeline-introduction {
+    max-width: 400px;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   Indications de navigation
+   ================================================== */
+
+.timeline-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1rem;
+
+    padding-block: 1.5rem;
+
+    border-top: 1px solid var(--border);
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    color: var(--text-secondary);
+}
+
+.timeline-scroll-hint {
+    color: var(--amber);
+}
+
+
+/* ==================================================
+   Piste chronologique horizontale
+   ================================================== */
+
+.timeline-track {
+    display: flex;
+    align-items: stretch;
+
+    gap: 2rem;
+
+    padding-bottom: 2rem;
+
+    overflow-x: auto;
+
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+
+    scrollbar-width: thin;
+    scrollbar-color: var(--amber) var(--carbon);
+}
+
+.timeline-track::-webkit-scrollbar {
+    height: 5px;
+}
+
+.timeline-track::-webkit-scrollbar-track {
+    background-color: var(--carbon);
+}
+
+.timeline-track::-webkit-scrollbar-thumb {
+    background-color: var(--amber);
+}
+
+
+/* ==================================================
+   Événements historiques
+   ================================================== */
+
+.timeline-event {
+    position: relative;
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 0 0 clamp(300px, 30vw, 430px);
+
+    min-width: 0;
+
+    scroll-snap-align: start;
+}
+
+
+/* ==================================================
+   Dates et connexions
+   ================================================== */
+
+.timeline-date {
+    position: relative;
+
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+}
+
+.timeline-date time {
+    display: block;
+
+    font-family: var(--font-heading);
+    font-size: clamp(4rem, 6vw, 6.5rem);
+    font-weight: 700;
+
+    line-height: 1;
+    letter-spacing: -0.07em;
+
+    color: var(--text-primary);
+
+    transition: color var(--transition-normal);
+}
+
+.timeline-date::after {
+    content: "";
+
+    position: absolute;
+
+    bottom: 0;
+    left: 0;
+
+    width: calc(100% + 2rem);
+    height: 1px;
+
+    background-color: rgba(196, 182, 156, 0.35);
+}
+
+.timeline-event:last-child .timeline-date::after {
+    width: 100%;
+}
+
+.timeline-dot {
+    position: absolute;
+
+    bottom: -5px;
+    left: 0;
+    z-index: 1;
+
+    width: 11px;
+    height: 11px;
+
+    border: 2px solid var(--amber);
+    border-radius: 50%;
+
+    background-color: var(--obsidian);
+
+    transition:
+        background-color var(--transition-normal),
+        box-shadow var(--transition-normal);
+}
+
+
+/* ==================================================
+   Configuration photographique individuelle
+   ================================================== */
+
+.event-1975 {
+    --timeline-image: url("../images/chronologie/1975.webp");
+    --timeline-position: center;
+}
+
+.event-1998 {
+    --timeline-image: url("../images/chronologie/1998.webp");
+    --timeline-position: center;
+}
+
+.event-2007 {
+    --timeline-image: url("../images/chronologie/2007.webp");
+    --timeline-position: center;
+}
+
+.event-2018 {
+    --timeline-image: url("../images/chronologie/2018.webp");
+    --timeline-position: center;
+}
+
+.event-2020 {
+    --timeline-image: url("../images/chronologie/2020.webp");
+    --timeline-position: center;
+}
+
+.event-2024 {
+    --timeline-image: url("../images/chronologie/2024.webp");
+    --timeline-position: center;
+}
+
+
+/* ==================================================
+   Photographies historiques
+   ================================================== */
+
+.timeline-photo {
+    position: relative;
+    isolation: isolate;
+
+    aspect-ratio: 16 / 10;
+
+    overflow: hidden;
+
+    border: 1px solid var(--border);
+
+    background-color: var(--carbon);
+}
+
+.timeline-photo::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image: var(--timeline-image);
+    background-size: cover;
+    background-position: var(--timeline-position, center);
+
+    filter: grayscale(100%) brightness(0.8);
+
+    transition:
+        filter 700ms ease,
+        transform 900ms var(--ease-reveal);
+}
+
+.timeline-photo::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(to top,
+            rgba(16, 17, 18, 0.4),
+            transparent 60%);
+
+    pointer-events: none;
+}
+
+
+/* ==================================================
+   Informations historiques
+   ================================================== */
+
+.timeline-event-content {
+    flex-grow: 1;
+
+    padding: 1.75rem;
+
+    background-color: var(--carbon);
+
+    border: 1px solid var(--border);
+    border-top: 0;
+
+    transition: border-color var(--transition-normal);
+}
+
+.timeline-category {
+    margin-bottom: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+
+    color: var(--amber);
+}
+
+.timeline-event-content h3 {
+    margin-bottom: 1rem;
+
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+
+.timeline-event-content p:last-child {
+    font-size: 0.9rem;
+
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   Interactions documentaires
+   ================================================== */
+
+.timeline-event:hover .timeline-date time {
+    color: var(--amber);
+}
+
+.timeline-event:hover .timeline-dot {
+    background-color: var(--amber);
+
+    box-shadow: 0 0 15px var(--amber);
+}
+
+.timeline-event:hover .timeline-photo::before {
+    filter: grayscale(0%) brightness(1);
+
+    transform: scale(1.06);
+}
+
+.timeline-event:hover .timeline-event-content {
+    border-color: var(--amber);
+}
+
+
+/* ==================================================
+   Conclusion de la chronologie
+   ================================================== */
+
+.timeline-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 2rem;
+
+    margin-top: 3rem;
+    padding-top: 2rem;
+
+    border-top: 1px solid var(--border);
+}
+
+.timeline-footer p {
+    max-width: 450px;
+
+    font-size: 0.9rem;
+
+    color: var(--text-secondary);
+}
+/* ==================================================
+   NEXUS — SCÈNE 05 : Configuration photographique
+   ================================================== */
+
+.event-1975 {
+    --timeline-image: url("../images/chronologie/1975.webp");
+    --timeline-position: 50% 50%;
+    --timeline-position-mobile: 50% 50%;
+    --timeline-brightness: 0.95;
+}
+
+.event-1998 {
+    --timeline-image: url("../images/chronologie/1998.webp");
+    --timeline-position: 50% 40%;
+    --timeline-position-mobile: 50% 40%;
+    --timeline-brightness: 0.95;
+}
+
+.event-2007 {
+    --timeline-image: url("../images/chronologie/2007.webp");
+    --timeline-position: 50% 35%;
+    --timeline-position-mobile: 50% 35%;
+    --timeline-brightness: 1.05;
+}
+
+.event-2018 {
+    --timeline-image: url("../images/chronologie/2018.webp");
+    --timeline-position: 50% 50%;
+    --timeline-position-mobile: 50% 50%;
+    --timeline-brightness: 0.95;
+}
+
+.event-2020 {
+    --timeline-image: url("../images/chronologie/2020.webp");
+    --timeline-position: 50% 50%;
+    --timeline-position-mobile: 50% 50%;
+    --timeline-brightness: 1;
+}
+
+.event-2024 {
+    --timeline-image: url("../images/chronologie/2024.webp");
+    --timeline-position: 50% 40%;
+    --timeline-position-mobile: 50% 40%;
+    --timeline-brightness: 0.95;
+}
+
+
+/* ==================================================
+   Traitement photographique
+   ================================================== */
+
+.timeline-event .timeline-photo {
+    background-color: var(--carbon);
+    background-image: var(--timeline-image);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: var(--timeline-position, center);
+
+    filter:
+        grayscale(100%) brightness(var(--timeline-brightness, 1));
+
+    transition:
+        filter 700ms ease,
+        background-position 700ms var(--ease-reveal);
+}
+
+
+/* ==================================================
+   Retour des couleurs
+   ================================================== */
+
+.timeline-event:hover .timeline-photo,
+.timeline-event:focus-within .timeline-photo {
+    filter:
+        grayscale(0%) brightness(var(--timeline-brightness, 1));
+}
+.event-2020 .timeline-photo {
+    background-size: contain;
+    background-color: var(--obsidian);
+}
+
+/* ==================================================
+   NEXUS — CORRECTIONS HTML ET ACCESSIBILITÉ
+   ================================================== */
+
+.network-title-line,
+.core-title-line,
+#archives-title > span {
+    display: block;
+}
+
+.archive-document-title {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.event-2020 .timeline-photo {
+    background-size: contain;
+    background-color: var(--obsidian);
+}

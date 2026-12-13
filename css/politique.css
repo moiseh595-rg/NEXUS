@@ -1,0 +1,1541 @@
+/* ==================================================
+   NEXUS — POLITIQUE ET DROIT
+   ================================================== */
+
+.politics-hero {
+    --article-photo:
+        url("../images/politique/hero.webp");
+}
+
+.politics-hero .article-hero-photo {
+    background-position: 50% 45%;
+    filter: grayscale(75%) brightness(0.9);
+}
+
+
+/* ==================================================
+   CHAPITRE 02 — COMPARAISON JURIDIQUE
+   ================================================== */
+
+.legal-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.legal-card {
+    --legal-accent: #8eb6d1;
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 4rem);
+
+    background-color: var(--obsidian);
+    color: var(--porcelain);
+
+    border-top: 3px solid var(--legal-accent);
+}
+
+.legal-prohibited {
+    --legal-accent: #e58b79;
+}
+
+.legal-card-topline {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+    text-transform: uppercase;
+    color: var(--titanium);
+}
+
+.legal-symbol {
+    display: grid;
+    place-items: center;
+
+    width: 100px;
+    height: 100px;
+
+    margin-block: 3rem 2rem;
+
+    border: 1px solid var(--legal-accent);
+    border-radius: 50%;
+
+    font-size: 3rem;
+    color: var(--legal-accent);
+}
+
+.legal-card h3 {
+    margin-bottom: 1.5rem;
+
+    font-size: clamp(1.8rem, 3.5vw, 3.5rem);
+}
+
+.legal-card p {
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+}
+
+.legal-status {
+    margin-top: auto;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid var(--border);
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+
+    color: var(--legal-accent);
+}
+
+
+/* Processus juridique */
+
+.legal-process {
+    margin-top: var(--space-xl);
+}
+
+.legal-process > h3 {
+    margin-block: 1rem 3rem;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.legal-process-track {
+    display: flex;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.legal-process-track article {
+    flex: 1 1 0;
+
+    min-width: 0;
+    padding: 1.5rem;
+
+    background-color: var(--white);
+    border: 1px solid rgba(16, 17, 18, 0.15);
+}
+
+.legal-process-track article > span {
+    display: block;
+
+    margin-bottom: 2rem;
+
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+
+    color: #756957;
+}
+
+.legal-process-track h4 {
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.legal-process-track p {
+    font-size: 0.85rem;
+    color: #4c5054;
+}
+
+.legal-process-arrow {
+    align-self: center;
+    font-size: 1.5rem;
+    color: #756957;
+}
+
+.legal-process-note {
+    margin-top: 1.5rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: #626568;
+}
+
+
+/* ==================================================
+   RESPONSIVE
+   ================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .legal-process-track {
+        flex-direction: column;
+    }
+
+    .legal-process-arrow {
+        transform: rotate(90deg);
+    }
+
+    .legal-process-track article {
+        padding: 2rem;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .legal-comparison {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .legal-symbol {
+        width: 75px;
+        height: 75px;
+
+        margin-block: 2rem 1.5rem;
+
+        font-size: 2rem;
+    }
+
+    .legal-process {
+        margin-top: 3rem;
+    }
+
+    .politics-hero .article-hero-photo {
+        background-position: center;
+        filter: grayscale(75%) brightness(0.75);
+    }
+
+}
+
+/* ==================================================
+   NEXUS — TRAITEMENT PHOTOGRAPHIQUE POLITIQUE
+   ================================================== */
+
+.politics-hero .article-hero-photo {
+    background-position: 70% 45%;
+    filter: grayscale(35%) brightness(0.9);
+}
+
+@media screen and (max-width: 900px) {
+
+    .politics-hero .article-hero-photo {
+        background-position: 75% 50%;
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .politics-hero .article-hero-photo {
+        background-position: 85% 50%;
+        filter: grayscale(40%) brightness(0.75);
+    }
+
+}
+
+
+/* ==================================================
+   CHAPITRE 03 — COMPARATEUR INSTITUTIONNEL
+   ================================================== */
+
+.jurisdiction-interface {
+    background-color: var(--carbon);
+    border: 1px solid var(--border);
+}
+
+.jurisdiction-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+
+    min-width: 0;
+    margin: 0;
+    padding: clamp(1.5rem, 4vw, 4rem);
+
+    border: 0;
+}
+
+.jurisdiction-controls legend {
+    padding: 1rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--titanium);
+}
+
+.jurisdiction-controls > input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+}
+
+.jurisdiction-controls > label {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    padding: 1rem 2rem;
+
+    border: 1px solid var(--border);
+
+    font-family: var(--font-heading);
+    cursor: pointer;
+
+    transition:
+        background-color var(--transition-normal),
+        color var(--transition-normal);
+}
+
+.jurisdiction-code {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+}
+
+.jurisdiction-controls > input:checked + label {
+    background-color: var(--amber);
+    color: var(--obsidian);
+    border-color: var(--amber);
+}
+
+.jurisdiction-controls > input:focus-visible + label {
+    outline: 2px solid var(--amber);
+    outline-offset: 5px;
+}
+
+.jurisdiction-display {
+    flex-basis: 100%;
+    min-width: 0;
+    padding-top: 2rem;
+}
+
+.jurisdiction-panel {
+    --jurisdiction-accent: #8eb6d1;
+
+    display: grid;
+    grid-template-columns:
+        minmax(0, 0.8fr)
+        minmax(0, 1.4fr);
+
+    background-color: var(--obsidian);
+    border: 1px solid var(--border);
+}
+
+.jurisdiction-europe {
+    --jurisdiction-accent: #c4b69c;
+    display: none;
+}
+
+#jurisdiction-eu:checked ~ .jurisdiction-display
+.jurisdiction-america {
+    display: none;
+}
+
+#jurisdiction-eu:checked ~ .jurisdiction-display
+.jurisdiction-europe {
+    display: grid;
+}
+
+.jurisdiction-identity {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 4rem);
+
+    border-right: 1px solid var(--border);
+
+    background-image:
+        radial-gradient(
+            ellipse at bottom left,
+            rgba(142, 182, 209, 0.12),
+            transparent 70%
+        );
+}
+
+.jurisdiction-identity > span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--jurisdiction-accent);
+}
+
+.jurisdiction-identity > strong {
+    font-family: var(--font-heading);
+    font-size: clamp(5rem, 11vw, 10rem);
+    line-height: 1;
+    letter-spacing: -0.08em;
+    color: var(--jurisdiction-accent);
+}
+
+.jurisdiction-identity h3 {
+    font-size: clamp(1.8rem, 3vw, 3rem);
+}
+
+.jurisdiction-identity p {
+    color: var(--text-secondary);
+}
+
+.jurisdiction-information {
+    padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.jurisdiction-information details {
+    border-bottom: 1px solid var(--border);
+}
+
+.jurisdiction-information summary {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+
+    padding-block: 1.5rem;
+
+    font-family: var(--font-heading);
+    font-weight: 600;
+
+    cursor: pointer;
+    list-style: none;
+}
+
+.jurisdiction-information summary::-webkit-details-marker {
+    display: none;
+}
+
+.jurisdiction-information summary > span {
+    color: var(--jurisdiction-accent);
+    transition: transform var(--transition-normal);
+}
+
+.jurisdiction-information details[open] summary > span {
+    transform: rotate(45deg);
+}
+
+.jurisdiction-information details > p {
+    padding-bottom: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.jurisdiction-information details > a {
+    display: inline-block;
+    margin-bottom: 1.5rem;
+    color: var(--jurisdiction-accent);
+    font-size: 0.85rem;
+}
+
+
+/* Événements institutionnels */
+
+.institutional-milestones {
+    display: flex;
+    gap: 1rem;
+    margin-top: 4rem;
+}
+
+.institutional-milestones article {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 0;
+
+    min-width: 0;
+    padding: clamp(1.5rem, 4vw, 3rem);
+
+    background-color: var(--carbon);
+    border-top: 2px solid var(--amber);
+}
+
+.institutional-milestones time {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--amber);
+}
+
+.institutional-milestones article > span {
+    margin-top: 1rem;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--titanium);
+}
+
+.institutional-milestones h3 {
+    margin-block: 1.5rem;
+}
+
+.institutional-milestones p {
+    margin-bottom: 2rem;
+    color: var(--text-secondary);
+}
+
+.institutional-milestones a {
+    margin-top: auto;
+    font-size: 0.85rem;
+    color: var(--amber);
+}
+
+.institutional-note {
+    max-width: 900px;
+    margin-inline: auto;
+    padding-top: var(--space-xl);
+    text-align: center;
+}
+
+.institutional-note h3 {
+    margin-block: 1.5rem;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.institutional-note > p:last-child {
+    max-width: 650px;
+    margin-inline: auto;
+    color: var(--text-secondary);
+}
+
+
+/* ==================================================
+   CHAPITRE 04 — DOSSIERS JUDICIAIRES
+   ================================================== */
+
+.case-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    min-height: 420px;
+
+    background-color: var(--obsidian);
+    color: var(--porcelain);
+}
+
+.case-hero-image {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image: url("../images/entreprises/google.webp");
+    background-size: cover;
+    background-position: 50% 40%;
+
+    filter: grayscale(65%) brightness(0.85);
+
+    transition:
+        transform var(--transition-slow),
+        filter var(--transition-slow);
+}
+
+.case-hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(16, 17, 18, 0.96),
+        rgba(16, 17, 18, 0.5) 55%,
+        rgba(16, 17, 18, 0.15)
+    );
+}
+
+.case-hero:hover .case-hero-image {
+    transform: scale(1.035);
+    filter: grayscale(15%) brightness(0.9);
+}
+
+.case-hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1rem;
+
+    min-height: 420px;
+    padding: clamp(2rem, 5vw, 5rem);
+}
+
+.case-hero-content > span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--amber);
+}
+
+.case-hero-content > strong {
+    font-family: var(--font-heading);
+    font-size: clamp(5rem, 12vw, 10rem);
+    line-height: 1;
+    color: var(--amber);
+}
+
+.case-hero-content h3 {
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.case-hero-content p {
+    color: var(--text-secondary);
+}
+
+
+/* Fiches judiciaires */
+
+.case-files {
+    margin-top: 2rem;
+    border-top: 1px solid rgba(16, 17, 18, 0.2);
+}
+
+.case-file {
+    border-bottom: 1px solid rgba(16, 17, 18, 0.2);
+}
+
+.case-file > summary {
+    display: grid;
+    grid-template-columns: 65px minmax(0, 1fr) 48px;
+    align-items: center;
+    gap: 1.5rem;
+
+    padding: 2rem 1rem;
+
+    list-style: none;
+    cursor: pointer;
+
+    transition: background-color var(--transition-normal);
+}
+
+.case-file > summary::-webkit-details-marker {
+    display: none;
+}
+
+.case-file > summary:hover,
+.case-file[open] > summary {
+    background-color: var(--white);
+}
+
+.case-number {
+    font-family: var(--font-mono);
+    font-size: 0.85rem;
+    color: #756957;
+}
+
+.case-title {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+}
+
+.case-jurisdiction {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: #626568;
+}
+
+.case-title > strong {
+    font-family: var(--font-heading);
+    font-size: clamp(1.6rem, 4vw, 3rem);
+    line-height: 1.2;
+}
+
+.case-status {
+    display: inline-block;
+    padding: 0.3rem 0.7rem;
+
+    font-family: var(--font-mono);
+    font-size: 0.65rem;
+
+    border: 1px solid currentColor;
+}
+
+.status-behavioural {
+    color: #315d78;
+}
+
+.status-financial {
+    color: #756957;
+}
+
+.case-toggle {
+    display: grid;
+    place-items: center;
+
+    width: 48px;
+    height: 48px;
+
+    border: 1px solid rgba(16, 17, 18, 0.2);
+    border-radius: 50%;
+
+    font-size: 1.5rem;
+
+    transition:
+        transform var(--transition-normal),
+        background-color var(--transition-normal);
+}
+
+.case-file[open] .case-toggle {
+    transform: rotate(45deg);
+    background-color: var(--amber);
+}
+
+.case-body {
+    padding: 2rem 1rem 3rem;
+}
+
+.case-facts {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+}
+
+.case-facts article {
+    padding: clamp(1.5rem, 3vw, 2.5rem);
+    background-color: var(--white);
+    border: 1px solid rgba(16, 17, 18, 0.15);
+}
+
+.case-facts article > span {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: #756957;
+}
+
+.case-facts h3 {
+    margin-block: 1rem;
+    font-size: clamp(1.3rem, 2.5vw, 2rem);
+}
+
+.case-facts p {
+    font-size: 0.9rem;
+    color: #4c5054;
+}
+
+.case-outcome {
+    margin-top: 1rem;
+    padding: clamp(1.5rem, 4vw, 3rem);
+
+    background-color: var(--obsidian);
+    color: var(--porcelain);
+
+    border-left: 3px solid var(--amber);
+}
+
+.case-outcome > span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--amber);
+}
+
+.case-outcome h3 {
+    margin-block: 1rem;
+}
+
+.case-outcome p {
+    max-width: 800px;
+    color: var(--text-secondary);
+}
+
+.case-outcome a {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--amber);
+}
+
+.case-amount {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+
+    margin-bottom: 2rem;
+    padding: clamp(2rem, 5vw, 5rem);
+
+    background-color: var(--obsidian);
+    color: var(--porcelain);
+
+    text-align: center;
+}
+
+.case-amount > span {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--titanium);
+}
+
+.case-amount > strong {
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 12vw, 10rem);
+    line-height: 1;
+    letter-spacing: -0.06em;
+    color: var(--amber);
+}
+
+.case-amount > strong > span {
+    font-size: 0.35em;
+}
+
+.case-amount p {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+}
+
+.case-comparison {
+    max-width: 850px;
+    margin-inline: auto;
+    padding-block: var(--space-xl) 2rem;
+    text-align: center;
+}
+
+.case-comparison h3 {
+    margin-block: 1.5rem;
+    font-size: clamp(2rem, 4vw, 4rem);
+}
+
+.case-comparison > p:last-child {
+    color: #4c5054;
+}
+
+#google .chapter-reference {
+    border-color: rgba(16, 17, 18, 0.2);
+    color: #626568;
+}
+
+#google .chapter-reference a {
+    color: #756957;
+}
+
+
+/* ==================================================
+   RESPONSIVE — CHAPITRES 03 ET 04
+   ================================================== */
+
+@media screen and (max-width: 900px) {
+
+    .jurisdiction-panel {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .jurisdiction-identity {
+        border-right: 0;
+        border-bottom: 1px solid var(--border);
+    }
+
+    .jurisdiction-identity > strong {
+        font-size: 6rem;
+    }
+
+    .case-facts {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+}
+
+@media screen and (max-width: 600px) {
+
+    .jurisdiction-controls > label {
+        flex-basis: 100%;
+    }
+
+    .jurisdiction-display {
+        padding-top: 1rem;
+    }
+
+    .institutional-milestones {
+        flex-direction: column;
+        margin-top: 2rem;
+    }
+
+    .institutional-note {
+        padding-top: 3rem;
+    }
+
+    .case-hero,
+    .case-hero-content {
+        min-height: 350px;
+    }
+
+    .case-file > summary {
+        grid-template-columns: 25px minmax(0, 1fr) 34px;
+        gap: 0.75rem;
+        padding: 1.5rem 0.5rem;
+    }
+
+    .case-toggle {
+        width: 34px;
+        height: 34px;
+    }
+
+    .case-body {
+        padding-inline: 0;
+    }
+
+    .case-comparison {
+        padding-top: 3rem;
+    }
+
+}
+
+
+/* ========================================
+   CHAPITRE 05 — META
+   ======================================== */
+
+.meta-investigation {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border: 1px solid var(--border);
+}
+
+.meta-visual {
+    position: relative;
+    isolation: isolate;
+    display: flex;
+    align-items: flex-end;
+    min-height: 480px;
+    overflow: hidden;
+    padding: clamp(2rem, 5vw, 4rem);
+    background: var(--carbon);
+}
+
+.meta-visual::before,
+.meta-visual::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+}
+
+.meta-visual::before {
+    background: url("../images/entreprises/meta.webp")
+                center / cover no-repeat;
+    filter: grayscale(65%);
+    transition: transform 800ms ease,
+                filter 800ms ease;
+}
+
+.meta-visual::after {
+    background: linear-gradient(
+        0deg,
+        rgba(16, 17, 18, .95),
+        rgba(16, 17, 18, .1)
+    );
+}
+
+.meta-visual:hover::before {
+    transform: scale(1.05);
+    filter: grayscale(0);
+}
+
+.meta-visual-content h3 {
+    font-size: clamp(4rem, 10vw, 9rem);
+    letter-spacing: -.08em;
+    margin-block: 1rem;
+}
+
+.meta-visual-content > p:last-child {
+    color: var(--text-secondary);
+}
+
+.meta-case {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: clamp(2rem, 5vw, 4rem);
+    background: var(--carbon);
+}
+
+.meta-case-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    color: var(--titanium);
+}
+
+.meta-case-label {
+    color: var(--amber);
+    font-family: var(--font-mono);
+    font-size: .8rem;
+    text-transform: uppercase;
+}
+
+.meta-case h3 {
+    font-size: clamp(2rem, 4vw, 3.8rem);
+}
+
+.meta-case > p:not(.meta-case-label) {
+    color: var(--text-secondary);
+}
+
+.political-source {
+    color: var(--amber);
+    text-decoration: underline;
+    text-underline-offset: .3em;
+    font-size: .85rem;
+}
+
+.meta-network {
+    padding: clamp(1.5rem, 5vw, 4rem);
+    margin-block: 4rem;
+    border: 1px solid var(--border);
+    background: radial-gradient(
+        ellipse at top,
+        rgba(196, 182, 156, .08),
+        transparent 65%
+    );
+}
+
+.meta-parent {
+    width: min(100%, 240px);
+    margin-inline: auto;
+    padding: 1.5rem;
+    border: 1px solid var(--amber);
+    text-align: center;
+}
+
+.meta-parent span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--amber);
+}
+
+.meta-parent strong {
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+}
+
+.meta-connector {
+    height: 65px;
+    width: 66.66%;
+    margin-inline: auto;
+    position: relative;
+    border-bottom: 1px solid var(--titanium);
+}
+
+.meta-connector::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    height: 100%;
+    width: 1px;
+    background: var(--titanium);
+}
+
+.meta-platforms {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1rem;
+    align-items: start;
+}
+
+.meta-platform {
+    position: relative;
+    background: var(--carbon);
+    border: 1px solid var(--border);
+    margin-top: 25px;
+}
+
+.meta-platform::before {
+    content: "";
+    position: absolute;
+    bottom: 100%;
+    left: 50%;
+    height: 25px;
+    width: 1px;
+    background: var(--titanium);
+}
+
+.meta-platform summary {
+    display: flex;
+    align-items: center;
+    gap: .8rem;
+    padding: 1.25rem;
+    cursor: pointer;
+    list-style: none;
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.meta-platform summary::-webkit-details-marker {
+    display: none;
+}
+
+.meta-platform summary > span:last-child {
+    margin-left: auto;
+    color: var(--amber);
+    transition: transform 200ms ease;
+}
+
+.meta-platform[open] summary > span:last-child {
+    transform: rotate(45deg);
+}
+
+.meta-platform[open] {
+    border-color: var(--amber);
+}
+
+.platform-symbol {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: white;
+}
+
+.platform-symbol.facebook {
+    background: #245bc0;
+}
+
+.platform-symbol.instagram {
+    background: linear-gradient(135deg, #783cb3, #bd385b);
+}
+
+.platform-symbol.whatsapp {
+    background: #237b55;
+}
+
+.meta-platform p {
+    padding: 0 1.25rem 1.25rem;
+    font-size: .9rem;
+    color: var(--text-secondary);
+}
+
+.meta-caption {
+    margin-top: 2rem;
+    text-align: center;
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    color: var(--titanium);
+}
+
+.meta-debate {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 2rem;
+}
+
+.meta-debate article {
+    padding: clamp(1.5rem, 4vw, 3rem);
+    background: var(--carbon);
+    border-top: 2px solid var(--amber);
+}
+
+.meta-debate h3 {
+    margin-block: 1rem;
+}
+
+.meta-debate article > p:last-child {
+    color: var(--text-secondary);
+}
+
+
+/* ========================================
+   CHAPITRE 06 — ARSENAL RÉGLEMENTAIRE
+   ======================================== */
+
+.regulation-console {
+    background: var(--obsidian);
+    color: var(--porcelain);
+    padding: clamp(1.25rem, 4vw, 4rem);
+}
+
+.regulation-console-header {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 1.5rem;
+    font-family: var(--font-mono);
+    font-size: .75rem;
+    color: var(--amber);
+}
+
+.regulation-instruction {
+    margin-block: 2rem;
+    color: var(--text-secondary);
+}
+
+.regulation-tool {
+    border-bottom: 1px solid var(--border);
+}
+
+.regulation-tool summary {
+    display: flex;
+    align-items: center;
+    gap: clamp(1rem, 3vw, 3rem);
+    padding-block: 2rem;
+    cursor: pointer;
+    list-style: none;
+}
+
+.regulation-tool summary::-webkit-details-marker {
+    display: none;
+}
+
+.tool-number {
+    font-family: var(--font-mono);
+    font-size: .85rem;
+    color: var(--titanium);
+}
+
+.tool-title {
+    flex: 1;
+    min-width: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(1.25rem, 3vw, 2.8rem);
+    font-weight: 600;
+    overflow-wrap: anywhere;
+}
+
+.tool-title small {
+    display: block;
+    margin-top: .5rem;
+    font-family: var(--font-mono);
+    font-size: .7rem;
+    font-weight: 400;
+    color: var(--titanium);
+}
+
+.tool-plus {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    border: 1px solid var(--border);
+    font-size: 1.5rem;
+    transition: transform 300ms ease,
+                background-color 300ms ease;
+}
+
+.regulation-tool[open] .tool-plus {
+    transform: rotate(45deg);
+    background: var(--amber);
+    color: var(--obsidian);
+}
+
+.regulation-tool[open] .tool-number {
+    color: var(--amber);
+}
+
+.regulation-tool summary:hover .tool-title {
+    color: var(--amber);
+}
+
+.tool-content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2rem;
+    padding: 0 0 2.5rem;
+    animation: political-reveal 400ms ease both;
+}
+
+.tool-content > div {
+    padding: 1.5rem;
+    background: var(--carbon);
+}
+
+.tool-content h3 {
+    font-family: var(--font-mono);
+    font-size: .8rem;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 1rem;
+}
+
+.tool-content p {
+    font-size: .9rem;
+    color: var(--text-secondary);
+}
+
+.regulation-console-footer {
+    padding-top: 2rem;
+    font-family: var(--font-mono);
+    font-size: .65rem;
+    color: var(--titanium);
+}
+
+.regulation-principle {
+    max-width: 900px;
+    margin: 5rem auto;
+    text-align: center;
+}
+
+.regulation-principle h3 {
+    font-size: clamp(2.5rem, 6vw, 6rem);
+    margin-block: 1.5rem;
+    letter-spacing: -.05em;
+}
+
+.regulation-principle p:last-child {
+    max-width: 700px;
+    margin-inline: auto;
+}
+
+
+/* ========================================
+   CHAPITRE 07 — SYNTHÈSE POLITIQUE
+   ======================================== */
+
+.political-questions {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 4rem;
+}
+
+.political-questions article {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: clamp(1.5rem, 3vw, 3rem);
+    border: 1px solid var(--border);
+    background: var(--carbon);
+    transition: border-color 300ms ease;
+}
+
+.political-questions article:hover {
+    border-color: var(--amber);
+}
+
+.political-questions article > span {
+    display: block;
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    color: var(--amber);
+    margin-bottom: 2rem;
+}
+
+.political-questions h3 {
+    margin-bottom: 1rem;
+}
+
+.political-questions p {
+    color: var(--text-secondary);
+    font-size: .95rem;
+}
+
+.political-verdict {
+    display: grid;
+    grid-template-columns: .65fr 1.35fr;
+    align-items: center;
+    gap: 4rem;
+    padding: clamp(2rem, 5vw, 5rem);
+    background: var(--porcelain);
+    color: var(--obsidian);
+}
+
+.political-verdict-number {
+    font-family: var(--font-heading);
+    font-size: clamp(7rem, 17vw, 17rem);
+    font-weight: 700;
+    letter-spacing: -.1em;
+    line-height: .9;
+}
+
+.political-verdict-number span {
+    color: #756957;
+}
+
+.political-verdict-text .eyebrow {
+    color: #756957;
+}
+
+.political-verdict-text h3 {
+    font-size: clamp(2rem, 4vw, 4rem);
+    margin-block: 1.5rem;
+}
+
+.political-verdict-text > p + p {
+    margin-top: 1rem;
+}
+
+.political-limitations {
+    margin-block: 3rem;
+    border: 1px solid var(--border);
+    padding: 1.5rem 2rem;
+}
+
+.political-limitations summary {
+    cursor: pointer;
+    font-family: var(--font-heading);
+    font-weight: 600;
+}
+
+.political-limitations ul {
+    padding-left: 1.25rem;
+    color: var(--text-secondary);
+}
+
+.political-limitations li {
+    margin-block: .8rem;
+}
+
+.political-limitations a {
+    color: var(--amber);
+    text-decoration: underline;
+    text-underline-offset: .3em;
+}
+
+.political-next {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+    border-top: 1px solid var(--border);
+    padding-top: 4rem;
+    margin-top: 5rem;
+}
+
+.political-next h3 {
+    margin-block: 1rem;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+.political-next p:last-child {
+    max-width: 650px;
+    color: var(--text-secondary);
+}
+
+.political-next .btn {
+    flex-shrink: 0;
+}
+
+#meta .chapter-evidence a,
+#sanctions .chapter-evidence a {
+    display: block;
+    width: fit-content;
+    margin-top: .75rem;
+}
+
+@keyframes political-reveal {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* ========================================
+   RESPONSIVE — CHAPITRES 05 À 07
+   ======================================== */
+
+@media screen and (max-width: 900px) {
+
+    .meta-investigation,
+    .political-verdict {
+        grid-template-columns: 1fr;
+    }
+
+    .meta-visual {
+        min-height: 380px;
+    }
+
+    .meta-platforms,
+    .tool-content {
+        grid-template-columns: 1fr;
+    }
+
+    .meta-connector {
+        width: 1px;
+        height: 35px;
+        border: 0;
+        background: var(--titanium);
+    }
+
+    .meta-platform {
+        margin-top: 0;
+    }
+
+    .meta-platform::before {
+        display: none;
+    }
+
+    .political-questions {
+        flex-direction: column;
+    }
+
+    .political-verdict {
+        gap: 2rem;
+    }
+
+    .political-next {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .meta-visual {
+        min-height: 300px;
+    }
+
+    .meta-debate {
+        grid-template-columns: 1fr;
+    }
+
+    .meta-network {
+        margin-block: 2rem;
+    }
+
+    .meta-platform summary {
+        padding: 1rem;
+    }
+
+    .regulation-tool summary {
+        gap: .8rem;
+    }
+
+    .tool-plus {
+        width: 32px;
+        height: 32px;
+    }
+
+    .tool-content {
+        gap: 1rem;
+    }
+
+    .political-verdict-number {
+        font-size: 7rem;
+    }
+
+    .political-limitations {
+        padding: 1.25rem;
+    }
+
+    .political-next .btn {
+        width: 100%;
+        white-space: normal;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .meta-visual:hover::before {
+        transform: none;
+    }
+
+    .tool-content {
+        animation: none;
+    }
+}
