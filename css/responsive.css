@@ -1399,3 +1399,39 @@
         flex-basis: 30px;
     }
 }
+
+
+/* ==================================================
+   Mobile viewport stability
+   ================================================== */
+
+@media (max-width: 900px) {
+
+    html {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+        overscroll-behavior-x: none;
+    }
+
+    body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+    }
+
+    .site-header {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    main,
+    .container {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    img {
+        max-width: 100%;
+    }
+}
