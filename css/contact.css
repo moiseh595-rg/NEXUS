@@ -623,3 +623,42 @@
         animation: none;
     }
 }
+
+
+/* Form field alignment */
+
+.contact-form,
+.contact-form fieldset,
+.form-field {
+    min-width: 0;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+    line-height: 1.5;
+}
+
+.form-field input,
+.form-field select {
+    min-height: 52px;
+}
+
+.form-field textarea {
+    resize: vertical;
+}
+
+.checkbox-option input,
+.demo-confirmation input {
+    flex-shrink: 0;
+}
+
+@media (max-width: 900px) {
+
+    .form-field input,
+    .form-field select,
+    .form-field textarea {
+        font-size: 16px;
+    }
+}
+

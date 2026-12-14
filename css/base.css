@@ -329,79 +329,93 @@ p {
 }
 
 /* ==================================================
-   Geometric icon alignment
+   NEXUS - Global visual refinement
    ================================================== */
 
-:is(
-    .concept-icon,
-    .daily-plus,
-    .scenario-plus,
-    .case-toggle,
-    .tool-plus,
-    .giant-icon,
-    .node-symbol,
-    .history-analysis summary span
-) {
-    display: inline-grid !important;
-    place-items: center !important;
+.btn {
+    min-height: 48px;
+    max-width: 100%;
+    text-align: center;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
 
+.btn-arrow {
     flex-shrink: 0;
-    font-size: 0 !important;
-    line-height: 0 !important;
-
-    background-image:
-        linear-gradient(currentColor, currentColor),
-        linear-gradient(currentColor, currentColor);
-
-    background-size:
-        12px 2px,
-        2px 12px;
-
-    background-position: center;
-    background-repeat: no-repeat;
 }
 
-/* Preserve the open-state background colours. */
-
-.daily-event[open] .daily-plus,
-.future-scenario[open] .scenario-plus,
-.regulation-tool[open] .tool-plus {
-    background-image:
-        linear-gradient(currentColor, currentColor),
-        linear-gradient(currentColor, currentColor);
-
-    background-size:
-        12px 2px,
-        2px 12px;
-
-    background-position: center;
-    background-repeat: no-repeat;
+summary {
+    min-width: 0;
 }
 
-/* Historical analysis indicators */
-
-.history-analysis summary span {
-    width: 24px;
-    height: 24px;
+summary > * {
+    min-width: 0;
 }
 
-/* Debate indicators */
+summary .geometric-plus {
+    flex-shrink: 0;
+}
 
-.debate-argument > summary::after {
+figure,
+fieldset {
+    min-inline-size: 0;
+}
+
+button,
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+
+:where(a, button, summary, input, select, textarea):focus-visible {
+    outline-offset: 4px;
+}
+
+
+
+/* NEXUS - Geometric interactive indicators */
+
+.geometric-plus {
+    position: relative;
+    display: inline-grid;
+    place-items: center;
+    min-width: 20px;
+    min-height: 20px;
+    flex-shrink: 0;
+    line-height: 1;
+}
+
+.geometric-plus::before,
+.geometric-plus::after {
     content: "";
-    display: block;
-
-    width: 20px;
-    height: 20px;
-
-    background-image:
-        linear-gradient(currentColor, currentColor),
-        linear-gradient(currentColor, currentColor);
-
-    background-size:
-        12px 2px,
-        2px 12px;
-
-    background-position: center;
-    background-repeat: no-repeat;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: currentColor;
+    pointer-events: none;
 }
+
+.geometric-plus::before {
+    width: 14px;
+    height: 2px;
+}
+
+.geometric-plus::after {
+    width: 2px;
+    height: 14px;
+}
+
+summary > .geometric-plus {
+    min-width: 20px;
+    min-height: 20px;
+}
+
+summary strong,
+summary h2,
+summary h3,
+summary h4 {
+    overflow-wrap: anywhere;
+}
+

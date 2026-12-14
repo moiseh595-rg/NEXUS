@@ -54,7 +54,11 @@
 
 .footer-main {
     display: grid;
-    grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(0, 1fr)
+        minmax(0, 1fr)
+        minmax(0, 1.2fr);
     gap: 3rem;
     padding-block: 4rem;
 }
@@ -180,3 +184,34 @@
 .footer-tagline span {
     display: block;
 }
+
+
+/* Footer alignment */
+
+.footer-main > * {
+    min-width: 0;
+}
+
+.footer-main a,
+.footer-main p {
+    overflow-wrap: anywhere;
+}
+
+.footer-signature img {
+    flex-shrink: 0;
+}
+
+.footer-signature > div {
+    min-width: 0;
+}
+
+@media (max-width: 360px) {
+    .footer-main {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .footer-wordmark {
+        font-size: clamp(3rem, 19vw, 5rem);
+    }
+}
+

@@ -20,7 +20,7 @@
     justify-content: space-between;
 
     min-height: 85px;
-    gap: 2rem;
+    gap: clamp(1rem, 2vw, 2rem);
 }
 
 
@@ -272,3 +272,40 @@
         height: 30px;
     }
 }
+
+
+/* Navigation alignment */
+
+.brand {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+}
+
+.brand-name {
+    line-height: 1;
+}
+
+.nav-links > li {
+    min-width: 0;
+}
+
+.nav-contact {
+    justify-content: center;
+    text-align: center;
+}
+
+.dropdown-menu a {
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+    .navigation {
+        gap: .75rem;
+    }
+
+    .burger {
+        flex-shrink: 0;
+    }
+}
+
